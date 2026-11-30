@@ -4,7 +4,7 @@ import * as SecureStore from 'expo-secure-store';
 import { Platform } from 'react-native';
 
 // SecureStore keys may only contain letters, digits, ".", "-" and "_".
-const KEY = 'mofin.refreshToken';
+const KEY = 'BudgetPerso.refreshToken';
 
 type Backend = {
   get(): Promise<string | null>;

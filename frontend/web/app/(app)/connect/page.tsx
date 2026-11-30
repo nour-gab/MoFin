@@ -17,10 +17,10 @@ import { cn } from "@/lib/utils";
 
 const MCP_URL = process.env.NEXT_PUBLIC_MCP_URL ?? "";
 const NOT_AVAILABLE = "The AI connector isn't available on this server yet.";
-const CONNECTOR_NAME = "MoFin — Monitor your Finances";
+const CONNECTOR_NAME = "BudgetPerso — Monitor your Finances";
 const CHATGPT_SETTINGS_URL = "https://chatgpt.com/#settings/Connectors";
 
-const GEMINI_CLI_CONFIG = JSON.stringify({ mcpServers: { mofin: { url: MCP_URL } } }, null, 2);
+const GEMINI_CLI_CONFIG = JSON.stringify({ mcpServers: { BudgetPerso: { url: MCP_URL } } }, null, 2);
 
 const CLIENTS = [
   { key: "claude", label: "Claude", hint: "Web, desktop and mobile", brand: CONNECTOR_BRAND.claude },
@@ -40,7 +40,7 @@ const TRUST: { Icon: LucideIcon; title: string; body: React.ReactNode }[] = [
   {
     Icon: EyeOff,
     title: "No keys to paste",
-    body: "You sign in here with your MoFin account. The assistant never sees your password.",
+    body: "You sign in here with your BudgetPerso account. The assistant never sees your password.",
   },
   {
     Icon: Undo2,
@@ -248,7 +248,7 @@ export default function ConnectPage() {
               <Steps>
                 <Step
                   n={1}
-                  title="Add MoFin to Claude"
+                  title="Add BudgetPerso to Claude"
                   action={openButton("Add to Claude", claudeDeepLink, <ClaudeLogo aria-hidden className="size-4" />)}
                 >
                   This opens Claude with the connector name and URL already filled in.
@@ -302,7 +302,7 @@ export default function ConnectPage() {
             <TabsContent value="gemini">
               <p className="mb-6 text-sm text-muted-foreground">
                 The consumer Gemini app doesn&apos;t support custom MCP connectors yet. If you use{" "}
-                <span className="font-medium text-foreground">Gemini CLI</span>, you can add MoFin to its settings file.
+                <span className="font-medium text-foreground">Gemini CLI</span>, you can add BudgetPerso to its settings file.
               </p>
               <Steps>
                 <Step n={1} title="Open the settings file">

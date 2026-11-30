@@ -25,11 +25,11 @@ export type SummaryConfig = { accountId: string };
 export const DEFAULT_SUMMARY_CONFIG: SummaryConfig = { accountId: ALL_ACCOUNTS };
 
 export const WIDGET_LINKS = {
-  dashboard: 'mofin://dashboard',
-  goals: 'mofin://goals',
-  refreshDashboard: 'mofin://refresh?to=dashboard',
-  refreshGoals: 'mofin://refresh?to=goals',
-  setup: (widget: WidgetName) => `mofin://widget-setup?widget=${widget}`,
+  dashboard: 'BudgetPerso://dashboard',
+  goals: 'BudgetPerso://goals',
+  refreshDashboard: 'BudgetPerso://refresh?to=dashboard',
+  refreshGoals: 'BudgetPerso://refresh?to=goals',
+  setup: (widget: WidgetName) => `BudgetPerso://widget-setup?widget=${widget}`,
 } as const;
 
 /**
@@ -77,8 +77,8 @@ function emptySummary(period: WidgetPeriod, message: string): SummaryWidgetProps
   };
 }
 
-export const signedOutSummary = (period: WidgetPeriod) => emptySummary(period, 'Open MoFin to sign in.');
-export const noAccountsSummary = (period: WidgetPeriod) => emptySummary(period, 'Add an account in MoFin to see it here.');
+export const signedOutSummary = (period: WidgetPeriod) => emptySummary(period, 'Open BudgetPerso to sign in.');
+export const noAccountsSummary = (period: WidgetPeriod) => emptySummary(period, 'Add an account in BudgetPerso to see it here.');
 
 export function periodRange(
   period: WidgetPeriod,

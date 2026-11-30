@@ -325,7 +325,7 @@ describe('GET /export (e2e)', () => {
       expect(res.status).toBe(200);
       expect(res.headers['content-type']).toMatch(/^application\/json/);
       expect(res.headers['content-disposition']).toMatch(
-        /^attachment; filename="mofin-export-\d{4}-\d{2}-\d{2}\.json"$/,
+        /^attachment; filename="BudgetPerso-export-\d{4}-\d{2}-\d{2}\.json"$/,
       );
 
       const doc = res.body;
@@ -413,7 +413,7 @@ describe('GET /export (e2e)', () => {
       expect(res.status).toBe(200);
       expect(res.headers['content-type']).toBe('text/csv; charset=utf-8');
       expect(res.headers['content-disposition']).toMatch(
-        /^attachment; filename="mofin-export-\d{4}-\d{2}-\d{2}\.csv"$/,
+        /^attachment; filename="BudgetPerso-export-\d{4}-\d{2}-\d{2}\.csv"$/,
       );
 
       const text = res.text;

@@ -77,7 +77,7 @@ describe('LogMailSender', () => {
 
 describe('FileCaptureMailSender', () => {
   it('writes each message as a JSON file', async () => {
-    const dir = await mkdtemp(join(tmpdir(), 'mofin-mail-'));
+    const dir = await mkdtemp(join(tmpdir(), 'BudgetPerso-mail-'));
     try {
       await new FileCaptureMailSender(dir).send({
         to: 'a@b.com',

@@ -31,7 +31,7 @@ describe("SidebarNav", () => {
       "Accounts",
       "Categories",
       "Goals",
-      "Ask MoFin",
+      "Ask BudgetPerso",
       "Drafts",
       "AI Connector",
     ]);
@@ -86,7 +86,7 @@ describe("SidebarNav", () => {
     const toggle = vi.fn();
     rerender(<SidebarNav onToggleCollapsed={toggle} />);
     const button = screen.getByRole("button", { name: "Collapse sidebar" });
-    expect(screen.getByRole("link", { name: "MoFin home" }).parentElement!.contains(button)).toBe(true);
+    expect(screen.getByRole("link", { name: "BudgetPerso home" }).parentElement!.contains(button)).toBe(true);
     fireEvent.click(button);
     expect(toggle).toHaveBeenCalled();
   });
@@ -120,12 +120,12 @@ describe("useSidebarCollapsed", () => {
     expect(first.result.current[0]).toBe(false);
     act(() => first.result.current[1](true));
     expect(first.result.current[0]).toBe(true);
-    expect(store.get("mofin:sidebar-collapsed")).toBe("1");
+    expect(store.get("BudgetPerso:sidebar-collapsed")).toBe("1");
     first.unmount();
     const second = renderHook(() => useSidebarCollapsed());
     expect(second.result.current[0]).toBe(true);
     act(() => second.result.current[1](false));
-    expect(store.get("mofin:sidebar-collapsed")).toBe("0");
+    expect(store.get("BudgetPerso:sidebar-collapsed")).toBe("0");
     vi.unstubAllGlobals();
   });
 

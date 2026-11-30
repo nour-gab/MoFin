@@ -21,7 +21,7 @@ export function LandingNav() {
     // The nav really sits over scrolling content, so it keeps its blur. avoid-ai-design-ignore: K3
     <header className="sticky top-0 z-40 border-b border-border/60 bg-background/80 backdrop-blur-md">
       <nav aria-label="Main" className="mx-auto flex h-16 max-w-6xl items-center gap-1 px-4 sm:gap-2 sm:px-6">
-        <Link href="/" aria-label="MoFin home" className="mr-auto">
+        <Link href="/" aria-label="BudgetPerso home" className="mr-auto">
           <Logo />
         </Link>
         {release?.android && (
@@ -32,7 +32,7 @@ export function LandingNav() {
         <ThemeToggle />
         {signedIn ? (
           <Link href="/dashboard" className={navLink}>
-            Open MoFin
+            Open BudgetPerso
           </Link>
         ) : (
           <>

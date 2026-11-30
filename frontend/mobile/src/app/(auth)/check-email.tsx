@@ -19,7 +19,7 @@ import { forgetPendingSignup, pendingSignupFor } from '@/lib/pending-signup';
 type Feedback = 'resent' | 'limited' | 'failed' | 'notYet' | null;
 
 /**
- * Waits for the emailed link. The link verifies on the MoFin website and offers to come back here;
+ * Waits for the emailed link. The link verifies on the BudgetPerso website and offers to come back here;
  * whenever the app returns to the foreground it tries to sign in with the credentials kept in memory.
  */
 export default function CheckEmailScreen() {
@@ -125,7 +125,7 @@ export default function CheckEmailScreen() {
       </View>
 
       <Text className="text-center text-[13px] leading-5 text-muted-foreground">
-        The link opens the MoFin website. Tap “Open the MoFin app” there and you&apos;ll be signed in here.
+        The link opens the BudgetPerso website. Tap “Open the BudgetPerso app” there and you&apos;ll be signed in here.
       </Text>
 
       <Button variant="ghost" className="mt-4 min-h-11" disabled={checking} onPress={continueAfterVerifying}>

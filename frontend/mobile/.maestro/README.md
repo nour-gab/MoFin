@@ -2,7 +2,7 @@
 
 **Status: written, NOT run.** There was no emulator where these were authored, and the Maestro docs site was unreachable at the time, so the YAML follows Maestro's documented command syntax from memory (`launchApp`, `tapOn`, `inputText`, `runFlow` with `env`, `extendedWaitUntil`, `evalScript`). Expect to adjust selectors/timeouts on the first real run.
 
-App id: `com.sedky02.mofin`. Selectors use accessibility labels/visible text (Maestro matches these as regex against the whole string) and a few `testID`s (`login-*`, `register-*`, `transaction-*`, `confirm-dialog-action`).
+App id: `com.sedky02.BudgetPerso`. Selectors use accessibility labels/visible text (Maestro matches these as regex against the whole string) and a few `testID`s (`login-*`, `register-*`, `transaction-*`, `confirm-dialog-action`).
 
 ## Flows
 | File | What | Needs |
@@ -21,7 +21,7 @@ App id: `com.sedky02.mofin`. Selectors use accessibility labels/visible text (Ma
 #    or a development build with the dev server running. A preview/release build is the more stable target:
 #    the dev-client launcher screen is not handled by these flows.
 # 2. Credentials via the environment (any MAESTRO_* variable is passed to the flows):
-export MAESTRO_EMAIL=...            # a user that has finished setup (local seed: demo@mofin.app, see the backend seed docs)
+export MAESTRO_EMAIL=...            # a user that has finished setup (local seed: demo@BudgetPerso.app, see the backend seed docs)
 export MAESTRO_PASSWORD=...
 export MAESTRO_NEW_PASSWORD=...     # any 8+ character password for the throwaway users
 cd frontend/mobile

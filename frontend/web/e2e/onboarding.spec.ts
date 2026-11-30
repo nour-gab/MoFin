@@ -9,7 +9,7 @@ const API = process.env.BACKEND_URL ?? "http://localhost:3000/api/v1";
 const PASSWORD = "Onboard#Pass1";
 
 async function newUser(request: APIRequestContext, tag: string, project: string) {
-  const email = `onb-${tag}-${Date.now().toString(36)}-${project}@mofin.test`;
+  const email = `onb-${tag}-${Date.now().toString(36)}-${project}@BudgetPerso.test`;
   const registered = await request.post(`${API}/auth/register`, { data: { email, password: PASSWORD, displayName: "Sami Test" } });
   expect(registered.ok(), `register failed with ${registered.status()}`).toBeTruthy();
   const login = await request.post("/api/auth/login", { data: { email, password: PASSWORD } });
@@ -23,7 +23,7 @@ test("set up the first account and the first transaction in one flow, then land 
   const main = page.getByRole("main");
   await expect(main.getByRole("heading", { level: 1, name: "Add your first account" })).toBeVisible();
   await expect(main.getByText("Step 1 of 2")).toBeVisible();
-  await expect(main.getByText(/^Welcome to MoFin, Sami\./)).toBeVisible();
+  await expect(main.getByText(/^Welcome to BudgetPerso, Sami\./)).toBeVisible();
 
   const violations = await runAxe(page, { include: "main" });
   await testInfo.attach("axe step 1", { body: formatViolations(violations) || "no violations", contentType: "text/plain" });

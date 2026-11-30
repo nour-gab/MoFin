@@ -26,9 +26,9 @@ describe("DashboardUnavailable", () => {
   });
 
   it.each([
-    ["server", "MoFin's server had a problem loading your dashboard."],
-    ["timeout", "MoFin is taking too long to respond."],
-    ["unreachable", "Can't reach MoFin right now. Check your connection and try again."],
+    ["server", "BudgetPerso's server had a problem loading your dashboard."],
+    ["timeout", "BudgetPerso is taking too long to respond."],
+    ["unreachable", "Can't reach BudgetPerso right now. Check your connection and try again."],
   ] as const)("%s: shows its copy and a Retry that refreshes the route", async (kind, text) => {
     render(<DashboardUnavailable kind={kind} />);
     expect(screen.getByRole("alert").textContent).toContain(text);

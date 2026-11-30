@@ -6,7 +6,7 @@ import { useSetup } from '@/hooks/useSetup';
 import { useStoredFlag } from '@/hooks/useStoredFlag';
 import { useUser } from '@/hooks/useUser';
 
-export const VOICE_TIP_KEY = 'mofin-voice-tip-shown';
+export const VOICE_TIP_KEY = 'BudgetPerso-voice-tip-shown';
 const TIP_WIDTH = 280;
 const TIP_MS = 8000;
 

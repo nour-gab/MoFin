@@ -33,7 +33,7 @@ export function installSessionEffects(): void {
  * Restores the stored session (one refresh, then /users/me, seeded into the cache under the same
  * key `useUser` reads) and loads the stored account pick and theme preference. Never rejects: the splash must always end.
  */
-const INSTALL_MARKER = 'mofin-installed';
+const INSTALL_MARKER = 'BudgetPerso-installed';
 
 /**
  * The iOS Keychain survives an uninstall, so a reinstalled app would silently resume an old

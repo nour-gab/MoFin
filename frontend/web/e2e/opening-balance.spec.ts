@@ -6,7 +6,7 @@ import { AXE_TAGS, formatViolations } from "./helpers/axe";
 // Archives its account at the end; needs `npm run e2e:seed`.
 test.use({ locale: "en-US" });
 
-const ACTIVE_ACCOUNT_COOKIE = "mofin-active-account";
+const ACTIVE_ACCOUNT_COOKIE = "BudgetPerso-active-account";
 
 type Account = { id: string; name: string; currency: string; openingBalance?: string };
 type Summary = { income: string; expenses: string; savingsRate: string };

@@ -11,7 +11,7 @@ export const THEME_LABELS: Record<ThemePreference, string> = {
 };
 
 // A per-device convenience (like the remembered account): losing it means "follow the system".
-const STORAGE_KEY = 'mofin-theme';
+const STORAGE_KEY = 'BudgetPerso-theme';
 const listeners = new Set<() => void>();
 let current: ThemePreference = 'system';
 

@@ -1,6 +1,6 @@
 # syntax=docker/dockerfile:1
 
-# MoFin web image: Next.js standalone output (output: "standalone" in
+# BudgetPerso web image: Next.js standalone output (output: "standalone" in
 # next.config.ts) served by its minimal server.js on Node 22 LTS.
 ARG NODE_VERSION=22
 

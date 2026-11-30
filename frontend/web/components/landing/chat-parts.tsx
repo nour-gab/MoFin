@@ -54,7 +54,7 @@ export function ChatWindow({
         <span className="text-sm font-semibold">{name}</span>
         <span className="ml-auto inline-flex items-center gap-1.5 rounded-full bg-primary/12 px-2.5 py-0.5 text-[11px] font-medium text-primary-text">
           <span className="size-1.5 rounded-full bg-primary" />
-          MoFin connected
+          BudgetPerso connected
         </span>
       </div>
       <div className="flex-1 p-5">{children}</div>

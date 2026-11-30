@@ -8,7 +8,7 @@ const API = process.env.BACKEND_URL ?? "http://localhost:3000/api/v1";
 const PASSWORD = "Order#Dash1pass";
 
 async function userWithData(request: APIRequestContext, project: string) {
-  const email = `order-${Date.now().toString(36)}-${project}@mofin.test`;
+  const email = `order-${Date.now().toString(36)}-${project}@BudgetPerso.test`;
   const registered = await request.post(`${API}/auth/register`, { data: { email, password: PASSWORD } });
   expect(registered.ok(), `register failed with ${registered.status()}`).toBeTruthy();
   const login = await request.post("/api/auth/login", { data: { email, password: PASSWORD } });

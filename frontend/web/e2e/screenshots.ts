@@ -54,7 +54,7 @@ async function main() {
       });
       await context.addInitScript((t) => {
         try {
-          localStorage.setItem("mofin-theme", t);
+          localStorage.setItem("BudgetPerso-theme", t);
         } catch {
           // storage unavailable
         }

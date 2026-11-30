@@ -48,7 +48,7 @@ describe("HowItWorks", () => {
     expect(track.className).not.toContain("320vh");
     expect(track.firstElementChild!.className).not.toContain("sticky");
     const shown = Array.from(container.querySelectorAll("p")).filter((p) => !p.closest(".invisible"));
-    expect(shown.some((p) => p.textContent?.includes("Done. I've added it to MoFin as a draft"))).toBe(true);
+    expect(shown.some((p) => p.textContent?.includes("Done. I've added it to BudgetPerso as a draft"))).toBe(true);
     expect(container.querySelector('[aria-current="step"]')?.textContent).toContain("It's saved");
   });
 });

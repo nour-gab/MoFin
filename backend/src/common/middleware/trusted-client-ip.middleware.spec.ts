@@ -93,8 +93,8 @@ describe('trustedClientIpMiddleware', () => {
     ['no secret is configured', undefined, SECRET],
   ])('strips both headers when %s', (_label, configured, presented) => {
     const req = run(configured, {
-      'X-Mofin-Bff-Secret': presented,
-      'X-Mofin-Client-Ip': '203.0.113.7',
+      'X-BudgetPerso-Bff-Secret': presented,
+      'X-BudgetPerso-Client-Ip': '203.0.113.7',
       'Content-Type': 'application/json',
     });
     expect(req.headers).toEqual({ 'content-type': 'application/json' });

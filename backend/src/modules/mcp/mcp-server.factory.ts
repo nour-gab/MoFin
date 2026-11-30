@@ -29,7 +29,7 @@ export class McpServerFactory {
 
   /** `origin` labels the drafts this session creates with the connected app's name. */
   create(userId: string, origin?: DraftOrigin): McpServer {
-    const server = new McpServer({ name: 'mofin', version: '0.1.0' });
+    const server = new McpServer({ name: 'BudgetPerso', version: '0.1.0' });
 
     // Bind to a loose signature: registering a union of differently-typed
     // schemas in a loop otherwise trips registerTool's deep generic inference.

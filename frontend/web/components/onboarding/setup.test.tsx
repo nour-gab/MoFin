@@ -18,7 +18,7 @@ describe("Setup", () => {
 
     expect(screen.getAllByRole("heading", { level: 1 })).toHaveLength(1);
     expect(screen.getByRole("heading", { level: 1 }).textContent).toBe("Add your first account");
-    expect(screen.getByText(/^Welcome to MoFin, Alex\./)).toBeTruthy();
+    expect(screen.getByText(/^Welcome to BudgetPerso, Alex\./)).toBeTruthy();
     expect(screen.getByText("Step 1 of 2")).toBeTruthy();
     expect(screen.getByRole("form", { name: "Add your first account" })).toBeTruthy();
     // Nothing to skip: the first account is the one thing the rest depends on.
@@ -27,7 +27,7 @@ describe("Setup", () => {
 
   it("works without a name", () => {
     render(<Setup step="account" accounts={[]} skip={() => {}} />);
-    expect(screen.getByText(/^Welcome to MoFin\./)).toBeTruthy();
+    expect(screen.getByText(/^Welcome to BudgetPerso\./)).toBeTruthy();
   });
 
   it("step 2: confirms the account, offers the two ways to record, and can be skipped", async () => {

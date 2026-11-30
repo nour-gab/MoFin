@@ -4,7 +4,7 @@ import type { Account, LedgerBalance } from "@/core/types";
 import { parseBalanceKey } from "@/core/format";
 
 /** Cookie mirroring the client's active-account choice, so the server can prefetch for it. */
-export const ACTIVE_ACCOUNT_COOKIE = "mofin-active-account";
+export const ACTIVE_ACCOUNT_COOKIE = "BudgetPerso-active-account";
 /** Stored when the user explicitly picks "All accounts" (distinct from "never chose"). */
 export const ALL_ACCOUNTS = "all";
 

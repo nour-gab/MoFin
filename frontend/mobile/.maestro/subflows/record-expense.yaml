@@ -1,4 +1,4 @@
-appId: com.sedky02.mofin
+appId: com.sedky02.BudgetPerso
 # On the transaction form (Add tab or setup step 2): records an expense. Env: TX_DESCRIPTION, TX_AMOUNT.
 ---
 - tapOn:

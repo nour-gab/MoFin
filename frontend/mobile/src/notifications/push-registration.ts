@@ -32,7 +32,7 @@ export async function readPermission(): Promise<PermissionState> {
 async function ensureAndroidChannel() {
   if (Platform.OS !== 'android') return;
   await Notifications.setNotificationChannelAsync(ANDROID_CHANNEL, {
-    name: 'MoFin',
+    name: 'BudgetPerso',
     importance: AndroidImportance.DEFAULT,
   });
 }

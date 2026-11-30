@@ -1,4 +1,4 @@
-appId: com.sedky02.mofin
+appId: com.sedky02.BudgetPerso
 # Creates a brand-new user with a unique email and signs in as it. Needs MAESTRO_NEW_PASSWORD
 # (>= 8 characters). The generated address is available as ${output.newEmail}.
 ---

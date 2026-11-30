@@ -1,6 +1,6 @@
 # syntax=docker/dockerfile:1
 
-# MoFin API image: NestJS + Prisma on Node 22 LTS.
+# BudgetPerso API image: NestJS + Prisma on Node 22 LTS.
 # Debian slim rather than Alpine: Prisma's schema engine and bcrypt's prebuilt
 # binary both target glibc, and Prisma needs OpenSSL at runtime.
 ARG NODE_VERSION=22

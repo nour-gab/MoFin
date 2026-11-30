@@ -79,9 +79,9 @@ afterEach(async () => {
 describe('VoiceOverlay', () => {
   it('stays closed until opened, then starts listening straight away', async () => {
     await render(<><VoiceOverlay /><PortalHost /></>);
-    expect(screen.queryByText('Ask MoFin')).toBeNull();
+    expect(screen.queryByText('Ask BudgetPerso')).toBeNull();
     await act(async () => voiceOverlay.open());
-    expect(screen.getByText('Ask MoFin')).toBeTruthy();
+    expect(screen.getByText('Ask BudgetPerso')).toBeTruthy();
     expect(speech.module.start).toHaveBeenCalledTimes(1);
   });
 
@@ -103,7 +103,7 @@ describe('VoiceOverlay', () => {
 
     expect(mockSend).toHaveBeenCalledTimes(1);
     expect(mockSend).toHaveBeenCalledWith({ chatId: null, content: 'Coffee 4.5', inputMode: 'voice' });
-    expect(await screen.findByLabelText('MoFin: Drafted. Approve it below.')).toBeTruthy();
+    expect(await screen.findByLabelText('BudgetPerso: Drafted. Approve it below.')).toBeTruthy();
     expect(screen.getByLabelText('Approve')).toBeTruthy();
   });
 
@@ -124,7 +124,7 @@ describe('VoiceOverlay', () => {
 
     await fireEvent.press(screen.getByLabelText('Open in chat'));
     expect(mockPush).toHaveBeenCalledWith({ pathname: '/ask/[id]', params: { id: 'chat-1' } });
-    expect(screen.queryByText('Ask MoFin')).toBeNull();
+    expect(screen.queryByText('Ask BudgetPerso')).toBeNull();
   });
 
   it('switches to typing, and sends typed questions as text', async () => {

@@ -96,8 +96,8 @@ test.describe("archived accounts", () => {
     expect(expected.EUR.archivedHolding, "fixture should have an archived EUR account holding money").toBeGreaterThan(0);
 
     // Dashboard scoped to "All accounts" (cookie for the server prefetch, localStorage for the client).
-    await context.addCookies([{ name: "mofin-active-account", value: "all", url: baseURL! }]);
-    await page.addInitScript(() => localStorage.setItem("mofin-active-account", "all"));
+    await context.addCookies([{ name: "BudgetPerso-active-account", value: "all", url: baseURL! }]);
+    await page.addInitScript(() => localStorage.setItem("BudgetPerso-active-account", "all"));
     await page.goto("/dashboard");
     // A click on the server-rendered switcher before hydration does nothing.
     await page.waitForLoadState("networkidle");

@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="t d">
-  <title id="t">MoFin</title>
-  <desc id="d">MoFin logo with the tagline: Know where your money goes. Log spending yourself, or let Claude or ChatGPT draft it, and nothing counts until you approve it.</desc>
+  <title id="t">BudgetPerso</title>
+  <desc id="d">BudgetPerso logo with the tagline: Know where your money goes. Log spending yourself, or let Claude or ChatGPT draft it, and nothing counts until you approve it.</desc>
   <defs>
     <radialGradient id="glow" cx="0.82" cy="0.35" r="0.55">
-      <stop offset="0" stop-color="#D7F205" stop-opacity="0.22"/>
-      <stop offset="1" stop-color="#D7F205" stop-opacity="0"/>
+      <stop offset="0" stop-color="#CBB8EE" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#CBB8EE" stop-opacity="0"/>
     </radialGradient>
     <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M40 0H0V40" fill="none" stroke="#F4F4EF" stroke-opacity="0.05"/>
+      <path d="M40 0H0V40" fill="none" stroke="#342B3F" stroke-opacity="0.05"/>
     </pattern>
     <clipPath id="frame"><rect width="1200" height="420" rx="28"/></clipPath>
   </defs>
@@ -36,62 +36,62 @@
   </style>
 
   <g clip-path="url(#frame)">
-    <rect width="1200" height="420" fill="#11120D"/>
+    <rect width="1200" height="420" fill="#FBF7EE"/>
     <rect width="1200" height="420" fill="url(#grid)"/>
     <rect class="glow" width="1200" height="420" fill="url(#glow)"/>
 
     <g transform="translate(80 92)">
-      <rect width="88" height="88" rx="22" fill="#D7F205"/>
-      <g fill="#11120D">
+      <rect width="88" height="88" rx="22" fill="#CBB8EE"/>
+      <g fill="#FBF7EE">
         <rect class="bar b1" x="19.25" y="33" width="13.75" height="33" rx="4"/>
         <rect class="bar b2" x="37.1" y="45.8" width="13.75" height="20.2" rx="4"/>
         <rect class="bar b3" x="55" y="20.2" width="13.75" height="45.8" rx="4"/>
       </g>
     </g>
-    <text class="rise r1" x="190" y="164" font-size="76" font-weight="700" letter-spacing="-3" fill="#F4F4EF">MoFin</text>
+    <text class="rise r1" x="190" y="164" font-size="76" font-weight="700" letter-spacing="-3" fill="#342B3F">BudgetPerso</text>
 
-    <text class="rise r2" x="80" y="250" font-size="40" font-weight="700" letter-spacing="-1.2" fill="#F4F4EF">Know where your money goes.</text>
-    <text class="rise r3" x="80" y="292" font-size="19" fill="#9A9D95">A personal finance app. Log what you spend yourself,</text>
-    <text class="rise r3" x="80" y="318" font-size="19" fill="#9A9D95">or let Claude or ChatGPT draft it. Nothing counts until you approve it.</text>
+    <text class="rise r2" x="80" y="250" font-size="40" font-weight="700" letter-spacing="-1.2" fill="#342B3F">Know where your money goes.</text>
+    <text class="rise r3" x="80" y="292" font-size="19" fill="#766E7B">A personal finance app. Log what you spend yourself,</text>
+    <text class="rise r3" x="80" y="318" font-size="19" fill="#766E7B">or let Claude or ChatGPT draft it. Nothing counts until you approve it.</text>
     <g class="rise r4" font-size="14" font-weight="600">
-      <rect x="80" y="346" width="96" height="30" rx="15" fill="none" stroke="#3A3C36"/>
-      <text x="128" y="366" text-anchor="middle" fill="#D7F205">NestJS</text>
-      <rect x="186" y="346" width="96" height="30" rx="15" fill="none" stroke="#3A3C36"/>
-      <text x="234" y="366" text-anchor="middle" fill="#D7F205">Next.js</text>
-      <rect x="292" y="346" width="86" height="30" rx="15" fill="none" stroke="#3A3C36"/>
-      <text x="335" y="366" text-anchor="middle" fill="#D7F205">Expo</text>
-      <rect x="388" y="346" width="76" height="30" rx="15" fill="none" stroke="#3A3C36"/>
-      <text x="426" y="366" text-anchor="middle" fill="#D7F205">MCP</text>
+      <rect x="80" y="346" width="96" height="30" rx="15" fill="none" stroke="#F4EEDF"/>
+      <text x="128" y="366" text-anchor="middle" fill="#CBB8EE">NestJS</text>
+      <rect x="186" y="346" width="96" height="30" rx="15" fill="none" stroke="#F4EEDF"/>
+      <text x="234" y="366" text-anchor="middle" fill="#CBB8EE">Next.js</text>
+      <rect x="292" y="346" width="86" height="30" rx="15" fill="none" stroke="#F4EEDF"/>
+      <text x="335" y="366" text-anchor="middle" fill="#CBB8EE">Expo</text>
+      <rect x="388" y="346" width="76" height="30" rx="15" fill="none" stroke="#F4EEDF"/>
+      <text x="426" y="366" text-anchor="middle" fill="#CBB8EE">MCP</text>
     </g>
 
     <g transform="translate(820 40)">
-      <rect width="300" height="226" rx="20" fill="#1A1A17" stroke="#2E2E2B"/>
-      <text x="24" y="40" font-size="13" fill="#9A9D95">Balance · USD</text>
-      <text x="24" y="78" font-size="34" font-weight="700" letter-spacing="-1" fill="#F4F4EF">$15,039.10</text>
-      <line x1="24" y1="200" x2="276" y2="200" stroke="#2E2E2B"/>
-      <g fill="#3A3C36">
+      <rect width="300" height="226" rx="20" fill="#FFFDF8" stroke="#E7DFD2"/>
+      <text x="24" y="40" font-size="13" fill="#766E7B">Balance · USD</text>
+      <text x="24" y="78" font-size="34" font-weight="700" letter-spacing="-1" fill="#342B3F">$15,039.10</text>
+      <line x1="24" y1="200" x2="276" y2="200" stroke="#E7DFD2"/>
+      <g fill="#F4EEDF">
         <rect class="col c1" x="28" y="158" width="28" height="42" rx="6"/>
         <rect class="col c2" x="70" y="142" width="28" height="58" rx="6"/>
         <rect class="col c3" x="112" y="150" width="28" height="50" rx="6"/>
         <rect class="col c4" x="154" y="128" width="28" height="72" rx="6"/>
         <rect class="col c5" x="196" y="116" width="28" height="84" rx="6"/>
-        <rect class="col c6" x="238" y="104" width="28" height="96" rx="6" fill="#D7F205"/>
+        <rect class="col c6" x="238" y="104" width="28" height="96" rx="6" fill="#CBB8EE"/>
       </g>
     </g>
 
     <g transform="translate(776 298)"><g class="chip">
-      <rect width="316" height="64" rx="16" fill="#F4F4EF" stroke="#11120D" stroke-width="2"/>
-      <text x="20" y="27" font-size="12" font-weight="600" fill="#6F6F68">“coffee with Sam, 4.50”</text>
-      <text x="20" y="48" font-size="15" font-weight="700" fill="#11120D">Dining out · −$4.50</text>
+      <rect width="316" height="64" rx="16" fill="#342B3F" stroke="#FBF7EE" stroke-width="2"/>
+      <text x="20" y="27" font-size="12" font-weight="600" fill="#766E7B">“coffee with Sam, 4.50”</text>
+      <text x="20" y="48" font-size="15" font-weight="700" fill="#FBF7EE">Dining out · −$4.50</text>
       <g class="pending">
-        <rect x="200" y="19" width="98" height="26" rx="13" fill="#11120D"/>
-        <circle class="dot" cx="218" cy="32" r="4" fill="#D7F205"/>
-        <text x="230" y="37" font-size="12" font-weight="700" fill="#F4F4EF">Draft</text>
+        <rect x="200" y="19" width="98" height="26" rx="13" fill="#FBF7EE"/>
+        <circle class="dot" cx="218" cy="32" r="4" fill="#CBB8EE"/>
+        <text x="230" y="37" font-size="12" font-weight="700" fill="#342B3F">Draft</text>
       </g>
       <g class="approved">
-        <rect x="200" y="19" width="98" height="26" rx="13" fill="#D7F205"/>
-        <path d="M211 32l4 4 8-8" fill="none" stroke="#11120D" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
-        <text x="227" y="37" font-size="12" font-weight="700" fill="#11120D">Approved</text>
+        <rect x="200" y="19" width="98" height="26" rx="13" fill="#CBB8EE"/>
+        <path d="M211 32l4 4 8-8" fill="none" stroke="#FBF7EE" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+        <text x="227" y="37" font-size="12" font-weight="700" fill="#FBF7EE">Approved</text>
       </g>
     </g></g>
   </g>

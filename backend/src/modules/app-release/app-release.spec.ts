@@ -9,7 +9,7 @@ const row = (over: Record<string, unknown> = {}) => ({
   platform: AppPlatform.ANDROID,
   version: '1.0.3',
   build: 12,
-  url: 'https://example.com/mofin.apk',
+  url: 'https://example.com/BudgetPerso.apk',
   legacyUrl: null,
   notes: ['Faster sync'],
   publishedAt: new Date('2026-11-09T00:00:00Z'),
@@ -33,7 +33,7 @@ describe('AppReleaseService.latest', () => {
     expect(latest.android).toEqual({
       version: '1.0.3',
       build: 12,
-      url: 'https://example.com/mofin.apk',
+      url: 'https://example.com/BudgetPerso.apk',
       legacyUrl: null,
       notes: ['Faster sync'],
       publishedAt: new Date('2026-11-09T00:00:00Z'),
@@ -58,7 +58,7 @@ describe('publishRelease', () => {
     platform: AppPlatform.ANDROID,
     version: '1.0.4',
     build: 13,
-    url: 'https://example.com/mofin-13.apk',
+    url: 'https://example.com/BudgetPerso-13.apk',
     notes: ['Update banner'],
   };
   const db = (newestBuild: number | null) => {
@@ -174,7 +174,7 @@ describe('AppReleaseController', () => {
     platform: 'ANDROID',
     version: '1.1.0',
     build: 5,
-    url: 'https://example.com/mofin-5.apk',
+    url: 'https://example.com/BudgetPerso-5.apk',
     notes: ['Widgets'],
   };
 

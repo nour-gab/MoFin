@@ -323,7 +323,7 @@ describeWithDb('POST /auth/google/id-token against PostgreSQL (e2e)', () => {
   let prisma: PrismaService;
   let google: Awaited<ReturnType<typeof fakeGoogle>>;
   const runId = Date.now().toString(36);
-  const emailOf = (label: string) => `g3-${runId}-${label}@mofin.test`;
+  const emailOf = (label: string) => `g3-${runId}-${label}@BudgetPerso.test`;
   let ipCounter = 0;
   const post = (path: string, body: object) =>
     request(app.getHttpServer())

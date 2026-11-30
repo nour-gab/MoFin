@@ -82,7 +82,7 @@ describe("authorLine", () => {
     expect(authorLine({ createdBy: sam }, "1")).toBe("Added by you");
   });
 
-  it("copes with someone who left MoFin", () => {
+  it("copes with someone who left BudgetPerso", () => {
     expect(authorLine({ createdBy: null, updatedBy: lee }, "9")).toBe("Edited by Lee");
     expect(authorLine({ createdBy: null }, "9")).toBeNull();
   });

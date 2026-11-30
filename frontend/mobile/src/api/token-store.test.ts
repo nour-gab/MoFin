@@ -13,7 +13,7 @@ describe('tokenStore (native backend)', () => {
   it('round-trips the refresh token through SecureStore with this-device-only access', async () => {
     await tokenStore.setRefreshToken('r1');
     expect(await tokenStore.getRefreshToken()).toBe('r1');
-    expect(SecureStore.setItemAsync).toHaveBeenCalledWith('mofin.refreshToken', 'r1', { keychainAccessible: 'WHEN_UNLOCKED_THIS_DEVICE_ONLY' });
+    expect(SecureStore.setItemAsync).toHaveBeenCalledWith('BudgetPerso.refreshToken', 'r1', { keychainAccessible: 'WHEN_UNLOCKED_THIS_DEVICE_ONLY' });
   });
 
   it('uses a key SecureStore accepts', () => {

@@ -31,7 +31,7 @@ export const MORE_GROUPS: MoreGroup[] = [
   {
     title: 'AI assistant',
     items: [
-      { href: '/ask', label: 'Ask MoFin', icon: MessageCircle, tone: 'ai' },
+      { href: '/ask', label: 'Ask BudgetPerso', icon: MessageCircle, tone: 'ai' },
       { href: '/connect', label: 'Connect Claude or ChatGPT', icon: Bot, tone: 'ai' },
     ],
   },
@@ -71,7 +71,7 @@ export function moreSubtitle(href: MoreHref, counts: MoreCounts): string {
     case '/connect':
       return counts.connectedApps
         ? `${plural(counts.connectedApps, 'app', 'apps')} connected`
-        : 'Use MoFin from your assistant';
+        : 'Use BudgetPerso from your assistant';
     case '/settings':
       return 'Profile, theme, security, data';
   }

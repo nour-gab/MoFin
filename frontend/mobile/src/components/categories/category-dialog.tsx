@@ -195,7 +195,7 @@ function CategoryDialogBody({
                 </Text>
                 <Icon as={ChevronDown} size={14} aria-hidden className={cn('text-muted-foreground', showAllIcons && 'rotate-180')} />
               </Pressable>
-              <Text className="text-xs text-muted-foreground">Pick an icon, or let MoFin choose one from the name.</Text>
+              <Text className="text-xs text-muted-foreground">Pick an icon, or let BudgetPerso choose one from the name.</Text>
             </View>
 
             <View className="gap-2">

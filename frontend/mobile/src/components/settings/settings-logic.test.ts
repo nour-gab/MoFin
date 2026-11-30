@@ -59,7 +59,7 @@ describe('sections', () => {
   });
 
   it('shows a placeholder instead of a demo’s generated email', () => {
-    expect(emailShown(user({ isDemo: true, email: 'demo-123@demo.mofin.app' }))).toBe('Temporary demo account');
+    expect(emailShown(user({ isDemo: true, email: 'demo-123@demo.BudgetPerso.app' }))).toBe('Temporary demo account');
     expect(emailShown(user())).toBe('alex@example.com');
     expect(emailShown(undefined)).toBe('');
   });
@@ -169,11 +169,11 @@ describe('export', () => {
 
   it("takes the backend's filename, in every Content-Disposition form", () => {
     const fb = fallbackExportName('csv');
-    expect(fb).toBe('mofin-export.csv');
-    expect(filenameFromDisposition('attachment; filename="mofin-export-2026-11-03.csv"', fb)).toBe(
-      'mofin-export-2026-11-03.csv',
+    expect(fb).toBe('BudgetPerso-export.csv');
+    expect(filenameFromDisposition('attachment; filename="BudgetPerso-export-2026-11-03.csv"', fb)).toBe(
+      'BudgetPerso-export-2026-11-03.csv',
     );
-    expect(filenameFromDisposition('attachment; filename=mofin.json', fb)).toBe('mofin.json');
+    expect(filenameFromDisposition('attachment; filename=BudgetPerso.json', fb)).toBe('BudgetPerso.json');
     expect(filenameFromDisposition(`attachment; filename="a.csv"; filename*=UTF-8''r%C3%A9sum%C3%A9.csv`, fb)).toBe(
       'résumé.csv',
     );
@@ -181,11 +181,11 @@ describe('export', () => {
 
   it('falls back when the header is missing or unusable, and never leaves the folder', () => {
     const fb = fallbackExportName('json');
-    expect(filenameFromDisposition(null, fb)).toBe('mofin-export.json');
-    expect(filenameFromDisposition('attachment', fb)).toBe('mofin-export.json');
-    expect(filenameFromDisposition('attachment; filename=""', fb)).toBe('mofin-export.json');
-    expect(filenameFromDisposition('attachment; filename=".."', fb)).toBe('mofin-export.json');
+    expect(filenameFromDisposition(null, fb)).toBe('BudgetPerso-export.json');
+    expect(filenameFromDisposition('attachment', fb)).toBe('BudgetPerso-export.json');
+    expect(filenameFromDisposition('attachment; filename=""', fb)).toBe('BudgetPerso-export.json');
+    expect(filenameFromDisposition('attachment; filename=".."', fb)).toBe('BudgetPerso-export.json');
     expect(filenameFromDisposition('attachment; filename="../../etc/passwd"', fb)).toBe('.._.._etc_passwd');
-    expect(filenameFromDisposition(`attachment; filename*=UTF-8''%E0%A4%A`, fb)).toBe('mofin-export.json');
+    expect(filenameFromDisposition(`attachment; filename*=UTF-8''%E0%A4%A`, fb)).toBe('BudgetPerso-export.json');
   });
 });

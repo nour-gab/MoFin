@@ -35,7 +35,7 @@ describe('who sees what', () => {
   it('hides the password form for a Google-only account, and keeps sign out everywhere', async () => {
     mockFetch(() => json(200, {}));
     await renderWithUser(<SecuritySection />, baseUser({ hasPassword: false }));
-    expect(screen.getByText(/You sign in with Google, so there's no MoFin password to change/)).toBeTruthy();
+    expect(screen.getByText(/You sign in with Google, so there's no BudgetPerso password to change/)).toBeTruthy();
     expect(screen.queryByLabelText('Current password')).toBeNull();
     expect(screen.getByLabelText('Sign out everywhere')).toBeTruthy();
   });

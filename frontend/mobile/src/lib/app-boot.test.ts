@@ -22,11 +22,11 @@ describe('bootApp on a fresh install', () => {
     await tokenStore.setRefreshToken('old-install-token');
     await bootApp();
     expect(await tokenStore.getRefreshToken()).toBeNull();
-    expect(await AsyncStorage.getItem('mofin-installed')).toBe('1');
+    expect(await AsyncStorage.getItem('BudgetPerso-installed')).toBe('1');
   });
 
   it('keeps the token on every later launch', async () => {
-    await AsyncStorage.setItem('mofin-installed', '1');
+    await AsyncStorage.setItem('BudgetPerso-installed', '1');
     await tokenStore.setRefreshToken('current-token');
     await bootApp();
     expect(await tokenStore.getRefreshToken()).toBe('current-token');
@@ -36,7 +36,7 @@ describe('bootApp on a fresh install', () => {
 describe('token store', () => {
   it('stores the token for this device only, readable while unlocked', async () => {
     await tokenStore.setRefreshToken('t');
-    expect(SecureStore.setItemAsync).toHaveBeenCalledWith('mofin.refreshToken', 't', {
+    expect(SecureStore.setItemAsync).toHaveBeenCalledWith('BudgetPerso.refreshToken', 't', {
       keychainAccessible: 'WHEN_UNLOCKED_THIS_DEVICE_ONLY',
     });
   });

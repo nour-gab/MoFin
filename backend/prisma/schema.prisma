@@ -242,7 +242,7 @@ model Transaction {
   /// accounts, not through this column.
   userId      String
   user        User              @relation(fields: [userId], references: [id], onDelete: Cascade)
-  /// Who entered it. Null once that person has deleted their MoFin user: the
+  /// Who entered it. Null once that person has deleted their BudgetPerso user: the
   /// record stays, because removing it would change the account's balance.
   createdById String?
   createdBy   User?             @relation("TransactionCreatedBy", fields: [createdById], references: [id], onDelete: SetNull)
@@ -504,7 +504,7 @@ model OAuthGrant {
 }
 
 // First-party backend session created by the cross-origin login bridge.
-// `sessionToken` stores a hash of the value placed in the mofin_as_session cookie.
+// `sessionToken` stores a hash of the value placed in the BudgetPerso_as_session cookie.
 model AuthSession {
   id           String   @id @default(uuid())
   sessionToken String   @unique

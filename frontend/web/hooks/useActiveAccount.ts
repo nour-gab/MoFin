@@ -9,7 +9,7 @@ import { ACTIVE_ACCOUNT_COOKIE, ALL_ACCOUNTS as ALL, resolveActiveAccount } from
 
 // A per-browser convenience (like a remembered tab), not server state: it only
 // pre-fills account fields, so losing it just means nothing gets pre-filled.
-const STORAGE_KEY = "mofin-active-account";
+const STORAGE_KEY = "BudgetPerso-active-account";
 const listeners = new Set<() => void>();
 
 function read(): string | undefined {

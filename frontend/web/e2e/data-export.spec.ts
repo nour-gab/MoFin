@@ -43,7 +43,7 @@ test.describe("settings data export", () => {
 
     const { name, body } = await download(page, "Export JSON");
 
-    expect(name).toMatch(/^mofin-export-\d{4}-\d{2}-\d{2}\.json$/);
+    expect(name).toMatch(/^BudgetPerso-export-\d{4}-\d{2}-\d{2}\.json$/);
     expect(body.length).toBeGreaterThan(0);
     const doc = JSON.parse(body.toString("utf8"));
     expect(doc).toEqual(
@@ -64,7 +64,7 @@ test.describe("settings data export", () => {
 
     const { name, body } = await download(page, "Export CSV");
 
-    expect(name).toMatch(/^mofin-export-\d{4}-\d{2}-\d{2}\.csv$/);
+    expect(name).toMatch(/^BudgetPerso-export-\d{4}-\d{2}-\d{2}\.csv$/);
     // UTF-8 BOM, so Excel keeps accents.
     expect([...body.subarray(0, 3)]).toEqual([0xef, 0xbb, 0xbf]);
     const lines = body.subarray(3).toString("utf8").trimEnd().split("\r\n");

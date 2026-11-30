@@ -17,7 +17,7 @@ import { customLogLevel, customProps, genReqId } from './pino-options';
         redact: [
           'req.headers.authorization',
           'req.headers.cookie',
-          'req.headers["x-mofin-bff-secret"]',
+          'req.headers["x-BudgetPerso-bff-secret"]',
           // Bodies are not logged today; this keeps a stored AI key out if that changes.
           'req.body.apiKey',
         ],

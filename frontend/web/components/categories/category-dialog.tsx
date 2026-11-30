@@ -223,7 +223,7 @@ export function CategoryDialog({
                     return (
                       <FormItem>
                         <div className="flex items-center justify-between gap-3">
-                          <FormLabelWithHint hintLabel="About the icon" hint="Pick an icon, or let MoFin choose one from the name.">
+                          <FormLabelWithHint hintLabel="About the icon" hint="Pick an icon, or let BudgetPerso choose one from the name.">
                             Icon
                           </FormLabelWithHint>
                           <button

@@ -96,21 +96,21 @@ describe('useActiveAccount', () => {
     await waitFor(() => expect(result.current.accountId).toBe('a1'));
     await act(async () => result.current.setAccountId(undefined));
     expect(result.current.accountId).toBeUndefined();
-    expect(await AsyncStorage.getItem('mofin-active-account')).toBe('all');
+    expect(await AsyncStorage.getItem('BudgetPerso-active-account')).toBe('all');
   });
 
   it('forgets the pick when asked (sign-out), in memory and on disk', async () => {
-    await AsyncStorage.setItem('mofin-active-account', 'all');
+    await AsyncStorage.setItem('BudgetPerso-active-account', 'all');
     const { result } = await renderHook(() => useActiveAccount(), { wrapper: wrapper() });
     await waitFor(() => expect(result.current.ready).toBe(true));
     expect(result.current.accountId).toBeUndefined();
     await act(async () => clearActiveAccount());
-    expect(await AsyncStorage.getItem('mofin-active-account')).toBeNull();
+    expect(await AsyncStorage.getItem('BudgetPerso-active-account')).toBeNull();
     await waitFor(() => expect(result.current.accountId).toBe('a1')); // main account again
   });
 
   it('ignores a stored id that is no longer an account', async () => {
-    await AsyncStorage.setItem('mofin-active-account', 'gone');
+    await AsyncStorage.setItem('BudgetPerso-active-account', 'gone');
     const { result } = await renderHook(() => useActiveAccount(), { wrapper: wrapper() });
     await waitFor(() => expect(result.current.accountId).toBe('a1'));
   });

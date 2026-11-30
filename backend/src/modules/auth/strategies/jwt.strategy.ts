@@ -12,7 +12,7 @@ interface JwtPayload {
 }
 
 /**
- * Web access tokens only: our issuer, the `mofin-web` audience, and a key distinct from
+ * Web access tokens only: our issuer, the `BudgetPerso-web` audience, and a key distinct from
  * JWT_MCP_SECRET, so an MCP token can never be replayed on REST.
  */
 @Injectable()

@@ -1,4 +1,4 @@
-appId: com.sedky02.mofin
+appId: com.sedky02.BudgetPerso
 # Expects the sign-in screen. Credentials come from env: MAESTRO_EMAIL, MAESTRO_PASSWORD.
 ---
 - extendedWaitUntil:

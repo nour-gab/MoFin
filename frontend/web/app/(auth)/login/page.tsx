@@ -119,7 +119,7 @@ export default function LoginPage() {
 
   return (
     <div>
-      <AuthHeading eyebrow="Sign in" title="Sign in to" accent="MoFin" subtitle="Pick up where you left off." />
+      <AuthHeading eyebrow="Sign in" title="Sign in to" accent="BudgetPerso" subtitle="Pick up where you left off." />
 
       {justReset && !rateLimited && (
         <div
@@ -213,7 +213,7 @@ export default function LoginPage() {
       </Form>
 
       <AuthSwitch className="mt-5">
-        New to MoFin?{" "}
+        New to BudgetPerso?{" "}
         <Link href="/register" className={AUTH_LINK}>
           Create an account
         </Link>

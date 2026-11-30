@@ -14,7 +14,7 @@ export type WidgetSettings = {
   hideAmounts: boolean;
 };
 
-const KEY = 'mofin-widget-settings';
+const KEY = 'BudgetPerso-widget-settings';
 export const DEFAULT_WIDGET_SETTINGS: WidgetSettings = {
   WeeklySummary: DEFAULT_SUMMARY_CONFIG,
   MonthlySummary: DEFAULT_SUMMARY_CONFIG,

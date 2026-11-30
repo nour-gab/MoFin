@@ -8,7 +8,7 @@ export const ACCESS_COOKIE = "access_token";
 export const REFRESH_COOKIE = "refresh_token";
 /**
  * A non-secret hint cookie set and cleared with the session, readable by client code; the
- * prerendered landing page uses it to offer "Open MoFin" instead of "Sign in". It grants nothing.
+ * prerendered landing page uses it to offer "Open BudgetPerso" instead of "Sign in". It grants nothing.
  */
 export { SIGNED_IN_COOKIE };
 

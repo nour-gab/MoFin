@@ -29,7 +29,7 @@ it('says so, with a way to turn them on, when the phone has not allowed notifica
   permissions.mockResolvedValue({ status: 'undetermined', canAskAgain: true });
   mockFetch(() => json(200, { notifyMcpDrafts: true, notifyRecurring: true }));
   await renderWithUser(<NotificationsSection />);
-  expect(await screen.findByText('Notifications are off for MoFin on this phone.')).toBeTruthy();
+  expect(await screen.findByText('Notifications are off for BudgetPerso on this phone.')).toBeTruthy();
   expect(screen.getByLabelText('Turn on notifications')).toBeTruthy();
 });
 

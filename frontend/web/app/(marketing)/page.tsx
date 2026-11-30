@@ -10,19 +10,19 @@ import { Hero } from "@/components/landing/hero";
 import { LandingNav } from "@/components/landing/landing-nav";
 
 const DESCRIPTION =
-  "MoFin keeps track of your money. Type what you spent or just say it in plain words; you check what it understood before anything is saved, then see where your money went and how close you are to your goals.";
+  "BudgetPerso keeps track of your money. Type what you spent or just say it in plain words; you check what it understood before anything is saved, then see where your money went and how close you are to your goals.";
 
 export const metadata: Metadata = {
-  // The root template would make this "… · MoFin".
-  title: { absolute: "MoFin: know where your money goes" },
+  // The root template would make this "… · BudgetPerso".
+  title: { absolute: "BudgetPerso: know where your money goes" },
   description: DESCRIPTION,
-  openGraph: { title: "MoFin: know where your money goes", description: DESCRIPTION, type: "website" },
+  openGraph: { title: "BudgetPerso: know where your money goes", description: DESCRIPTION, type: "website" },
 };
 
 const AI_POINTS = [
   'Ask the way you\'d ask a person: "How much did I spend on food this month?"',
   "Answers come from your real balances, goals and transactions.",
-  "Anything it adds waits as a draft until you approve it in MoFin.",
+  "Anything it adds waits as a draft until you approve it in BudgetPerso.",
 ];
 
 const PROMISES = [
@@ -77,7 +77,7 @@ export default function LandingPage() {
                 Just ask Claude or ChatGPT.
               </h2>
               <p className="mt-4 max-w-md text-muted-foreground">
-                Connect MoFin once, and your assistant can check your spending, your goals and your balances whenever
+                Connect BudgetPerso once, and your assistant can check your spending, your goals and your balances whenever
                 you ask.
               </p>
               <ul className="mt-6 max-w-md list-disc space-y-2 pl-5 text-sm marker:text-primary-text">
@@ -133,7 +133,7 @@ export default function LandingPage() {
               </a>
             </nav>
           </div>
-          <p className="mt-8 text-xs text-muted-foreground">© 2026 MoFin</p>
+          <p className="mt-8 text-xs text-muted-foreground">© 2026 BudgetPerso</p>
         </div>
       </footer>
     </>

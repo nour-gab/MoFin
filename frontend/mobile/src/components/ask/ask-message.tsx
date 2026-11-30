@@ -140,7 +140,7 @@ export function AssistantMessage({ message }: { message: AiChatMessage }) {
     <View className="flex-row gap-3">
       <Avatar />
       <View className="min-w-0 flex-1 gap-3">
-        <View accessible accessibilityLabel={`MoFin: ${message.content}`}>
+        <View accessible accessibilityLabel={`BudgetPerso: ${message.content}`}>
           <RichText text={message.content} />
         </View>
         {message.charts.map((chart, i) => (
@@ -163,7 +163,7 @@ export function AssistantMessage({ message }: { message: AiChatMessage }) {
 
 export function ThinkingMessage() {
   return (
-    <View className="flex-row gap-3" accessibilityLiveRegion="polite" accessibilityLabel="MoFin is looking at your data">
+    <View className="flex-row gap-3" accessibilityLiveRegion="polite" accessibilityLabel="BudgetPerso is looking at your data">
       <Avatar />
       <View className="rounded-3xl rounded-tl-lg border border-border bg-card px-4 py-3">
         <Text className="text-sm text-muted-foreground">Looking at your data…</Text>

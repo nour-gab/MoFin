@@ -1,6 +1,6 @@
 ---
 name: decimal-money
-description: Decimal-safe money handling for MoFin using decimal.js — arithmetic helpers, Intl-based formatting, input parsing, and currency-match validation. Use for lib/decimal.ts, lib/format.ts, and any component that renders or accepts money.
+description: Decimal-safe money handling for BudgetPerso using decimal.js — arithmetic helpers, Intl-based formatting, input parsing, and currency-match validation. Use for lib/decimal.ts, lib/format.ts, and any component that renders or accepts money.
 ---
 
 # Decimal money

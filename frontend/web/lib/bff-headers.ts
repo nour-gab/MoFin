@@ -1,10 +1,10 @@
 // Server-only: BFF_SHARED_SECRET must never reach the browser (no NEXT_PUBLIC_).
 
 /** Proves to the backend that a request comes from this BFF. */
-export const BFF_SECRET_HEADER = "x-mofin-bff-secret";
+export const BFF_SECRET_HEADER = "x-BudgetPerso-bff-secret";
 
 /** The client IP this BFF saw; the backend only trusts it next to the secret. */
-export const CLIENT_IP_HEADER = "x-mofin-client-ip";
+export const CLIENT_IP_HEADER = "x-BudgetPerso-client-ip";
 
 /**
  * On Vercel the edge overwrites X-Forwarded-For with the client's address, so its first entry is

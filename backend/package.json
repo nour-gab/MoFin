@@ -1,8 +1,8 @@
 {
-  "name": "mofin-backend",
+  "name": "BudgetPerso-backend",
   "version": "0.1.0",
   "private": true,
-  "description": "MoFin AI-native personal finance backend",
+  "description": "BudgetPerso AI-native personal finance backend",
   "scripts": {
     "postinstall": "prisma generate",
     "build": "nest build",

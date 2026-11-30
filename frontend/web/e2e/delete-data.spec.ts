@@ -8,7 +8,7 @@ test.describe("settings delete data", () => {
   test.use({ storageState: { cookies: [], origins: [] } });
 
   test("delete all data and stay signed in", async ({ page }, testInfo) => {
-    const email = `delete-data-${Date.now().toString(36)}-${testInfo.project.name}@mofin.test`;
+    const email = `delete-data-${Date.now().toString(36)}-${testInfo.project.name}@BudgetPerso.test`;
     const password = "Throwaway#Pass1";
 
     const registered = await page.request.post("/api/auth/register", { data: { email, password } });

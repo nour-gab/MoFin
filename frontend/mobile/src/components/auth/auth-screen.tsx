@@ -9,7 +9,7 @@ import { Text } from '@/components/ui/text';
 import { cn } from '@/lib/utils';
 
 /**
- * The frame every sign-in screen shares: a short dark header with the MoFin name over two faint
+ * The frame every sign-in screen shares: a short dark header with the BudgetPerso name over two faint
  * rings, then a sheet with the title (second line in the brand color), a subtitle and the form.
  * `centered` is for result screens, which put a scene above a centered title.
  */
@@ -48,7 +48,7 @@ export function AuthScreen({
               />
               <View className="flex-row items-center gap-2">
                 <LogoMark size={28} />
-                <Text className="text-xl font-extrabold tracking-tight text-brand-lime">MoFin</Text>
+                <Text className="text-xl font-extrabold tracking-tight text-brand-lime">BudgetPerso</Text>
               </View>
             </View>
             <View

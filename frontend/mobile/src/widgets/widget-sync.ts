@@ -40,7 +40,7 @@ export type WidgetsProps = {
 
 export const FOREGROUND_MIN_MS = 60_000;
 export const REFRESH_DEBOUNCE_MS = 5_000;
-const LAST_KEY = 'mofin-widgets-shown';
+const LAST_KEY = 'BudgetPerso-widgets-shown';
 const LIST_LIMIT = 100;
 
 const WIDGETS = {

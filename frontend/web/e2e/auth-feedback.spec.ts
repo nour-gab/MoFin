@@ -67,7 +67,7 @@ test.describe("session expiry on New transaction", () => {
     expect(mainId, "fixture account Main checking not found: run `npm run e2e:seed`").toBeTruthy();
 
     // Pin the active account so the form's default account is stable.
-    await page.addInitScript((id) => localStorage.setItem("mofin-active-account", id), mainId);
+    await page.addInitScript((id) => localStorage.setItem("BudgetPerso-active-account", id), mainId);
 
     // A session of our own: the shared storage state must stay valid for other
     // specs. Login is rate limited, so this spec signs in twice in total.
@@ -118,7 +118,7 @@ test.describe("session expiry on New transaction", () => {
     await expect(page.getByLabel("Date", { exact: true })).toHaveValue(before.date);
 
     // Restored once: the stash is gone, and a reload starts from a blank form.
-    expect(await page.evaluate(() => sessionStorage.getItem("mofin-unsaved-transaction"))).toBeNull();
+    expect(await page.evaluate(() => sessionStorage.getItem("BudgetPerso-unsaved-transaction"))).toBeNull();
     await page.reload();
     await expect(page.getByLabel("Amount in USD")).toHaveValue("");
     await expect(page.getByRole("status").filter({ hasText: "Restored your unsaved transaction." })).toHaveCount(0);

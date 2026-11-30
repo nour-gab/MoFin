@@ -8,7 +8,7 @@ services:
     environment:
       POSTGRES_USER: ${POSTGRES_USER:-postgres}
       POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-postgres}
-      POSTGRES_DB: ${POSTGRES_DB:-mofin}
+      POSTGRES_DB: ${POSTGRES_DB:-BudgetPerso}
     # Not published on the host: only the backend talks to it, and this keeps
     # the stack clear of a Postgres already listening on 5432.
     volumes:
@@ -28,7 +28,7 @@ services:
     environment:
       NODE_ENV: production
       PORT: 3000
-      DATABASE_URL: postgresql://${POSTGRES_USER:-postgres}:${POSTGRES_PASSWORD:-postgres}@postgres:5432/${POSTGRES_DB:-mofin}?schema=public
+      DATABASE_URL: postgresql://${POSTGRES_USER:-postgres}:${POSTGRES_PASSWORD:-postgres}@postgres:5432/${POSTGRES_DB:-BudgetPerso}?schema=public
       JWT_ACCESS_SECRET: ${JWT_ACCESS_SECRET:-local-demo-only-jwt-access-key-7f3c9a1e5b2d4806}
       JWT_MCP_SECRET: ${JWT_MCP_SECRET:-local-demo-only-jwt-mcp-key-4b8e2d6a0c9f1e37}
       REFRESH_TOKEN_SECRET: ${REFRESH_TOKEN_SECRET:-local-demo-only-refresh-key-9d1f5c3a7e2b8064}

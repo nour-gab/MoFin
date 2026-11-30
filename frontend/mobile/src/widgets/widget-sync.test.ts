@@ -172,7 +172,7 @@ describe('installWidgetSync', () => {
     await requestWidgetSync('start');
     mockEndListeners.forEach((l) => l('signed_out'));
     for (const name of ['WeeklySummary', 'MonthlySummary', 'Goals']) expect(last(name).message).toMatch(/sign in/);
-    expect(await AsyncStorage.getItem('mofin-widgets-shown')).toBeNull();
+    expect(await AsyncStorage.getItem('BudgetPerso-widgets-shown')).toBeNull();
   });
 
   it('keeps the numbers but asks to sign in when the session expired', async () => {

@@ -19,7 +19,7 @@ const secure = SecureStore as unknown as {
   setItemAsync: jest.Mock;
   deleteItemAsync: jest.Mock;
 };
-const KEY = 'mofin.refreshToken';
+const KEY = 'BudgetPerso.refreshToken';
 const API = 'https://api.test/api/v1';
 
 type Call = { url: string; method: string; auth?: string; body?: unknown };

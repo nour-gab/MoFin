@@ -125,7 +125,7 @@ describe('login', () => {
 
   it('Google is disabled with a reason where the native module is missing', async () => {
     await render(<LoginScreen />);
-    expect(screen.getByText(/Google sign-in needs the MoFin app build/)).toBeTruthy();
+    expect(screen.getByText(/Google sign-in needs the BudgetPerso app build/)).toBeTruthy();
   });
 });
 
@@ -146,7 +146,7 @@ describe('register', () => {
   it('maps a 400 field error from the backend onto the field', async () => {
     mockFetch(400, { message: 'Validation failed', errors: [{ path: 'email', message: 'Use your own email address' }] });
     await render(<RegisterScreen />);
-    await fireEvent.changeText(screen.getByLabelText('Email'), 'x@demo.mofin.app');
+    await fireEvent.changeText(screen.getByLabelText('Email'), 'x@demo.BudgetPerso.app');
     await fireEvent.changeText(screen.getByLabelText('Password'), 'long-enough-1');
     await fireEvent.press(screen.getByText('Create account'));
     expect(await screen.findByText('Use your own email address')).toBeTruthy();

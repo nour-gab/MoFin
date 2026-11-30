@@ -1,4 +1,4 @@
-appId: com.sedky02.mofin
+appId: com.sedky02.BudgetPerso
 name: Edit, delete and undo a transaction
 # Needs: a user with at least one account. Creates its own transaction first.
 # Env: MAESTRO_EMAIL, MAESTRO_PASSWORD

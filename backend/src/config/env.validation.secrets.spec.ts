@@ -12,7 +12,7 @@ const strong = (seed: string) => `${seed}-4fA9xQ2LmZ8vTn7KdW3pYb6RcJ1hUe5G`;
 
 function baseEnv(): Record<string, unknown> {
   return {
-    DATABASE_URL: 'postgresql://user:pass@localhost:5432/mofin',
+    DATABASE_URL: 'postgresql://user:pass@localhost:5432/BudgetPerso',
     JWT_ACCESS_SECRET: strong('access'),
     JWT_MCP_SECRET: strong('mcp'),
     REFRESH_TOKEN_SECRET: strong('refresh'),

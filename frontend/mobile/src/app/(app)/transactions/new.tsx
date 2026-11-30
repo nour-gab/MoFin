@@ -16,7 +16,7 @@ export default function NewTransactionScreen() {
           headerRight: () => (
             <Pressable
               role="link"
-              accessibilityLabel="Describe it instead: MoFin drafts it for you"
+              accessibilityLabel="Describe it instead: BudgetPerso drafts it for you"
               // AI drafts is a tab under this sheet: close the sheet onto it rather than stacking a second set of tabs.
               onPress={() => router.dismissTo({ pathname: '/drafts', params: { compose: '1' } })}
               className="min-h-10 flex-row items-center gap-1.5 rounded-full bg-primary/15 px-3.5 active:opacity-70">

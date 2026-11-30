@@ -58,7 +58,7 @@ export default function LoginScreen() {
   const expired = endReason === 'expired' && !submitted;
 
   return (
-    <AuthScreen title="Sign in to" accent="MoFin" subtitle="Pick up where you left off.">
+    <AuthScreen title="Sign in to" accent="BudgetPerso" subtitle="Pick up where you left off.">
       {rateLimited ? <Notice kind="error">{AUTH_COPY.rateLimited}</Notice> : null}
       {justVerified && !rateLimited ? <Notice kind="success">{AUTH_COPY.verified}</Notice> : null}
       {expired && !justVerified && !rateLimited ? <Notice kind="info">{AUTH_COPY.expired}</Notice> : null}
@@ -104,7 +104,7 @@ export default function LoginScreen() {
       </View>
 
       <Text className="mt-5 text-center text-sm text-muted-foreground">
-        New to MoFin?{' '}
+        New to BudgetPerso?{' '}
         <Link href="/register" className="font-semibold text-primary-text">
           Create an account
         </Link>

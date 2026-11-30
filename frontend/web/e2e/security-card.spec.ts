@@ -13,7 +13,7 @@ test.describe("settings security card", () => {
   test.use({ storageState: { cookies: [], origins: [] } });
 
   test("change the password and stay signed in, then sign out everywhere", async ({ page, browser }, testInfo) => {
-    const email = `b23a-${Date.now().toString(36)}-${testInfo.project.name}@mofin.test`;
+    const email = `b23a-${Date.now().toString(36)}-${testInfo.project.name}@BudgetPerso.test`;
     const oldPassword = "Original#Pass1";
     const newPassword = "Brand-New#Pass2";
 

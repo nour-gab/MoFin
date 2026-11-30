@@ -5,8 +5,8 @@ import { homedir } from "node:os";
 import { basename, resolve } from "node:path";
 import { chromium } from "@playwright/test";
 
-const REPO = process.env.E2E_GH_REPO ?? "sedky02/MoFin";
-const profileDir = process.env.E2E_GH_PROFILE ?? resolve(homedir(), ".cache/mofin-gh-profile");
+const REPO = process.env.E2E_GH_REPO ?? "sedky02/BudgetPerso";
+const profileDir = process.env.E2E_GH_PROFILE ?? resolve(homedir(), ".cache/BudgetPerso-gh-profile");
 
 const args = process.argv.slice(2);
 const outIdx = args.indexOf("--out");

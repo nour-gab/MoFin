@@ -37,7 +37,7 @@ test.describe("register form", () => {
   test("registering opens /login with the email filled in and no password in the URL", async ({
     page,
   }, testInfo) => {
-    const email = `b46-${Date.now().toString(36)}-${testInfo.project.name}@mofin.test`;
+    const email = `b46-${Date.now().toString(36)}-${testInfo.project.name}@BudgetPerso.test`;
     const password = "Chosen#Pass1";
     await page.goto("/register");
     await page.getByRole("textbox", { name: "Email" }).fill(email);

@@ -10,7 +10,7 @@ type ThemeContextValue = {
 };
 
 const ThemeContext = React.createContext<ThemeContextValue | null>(null);
-const STORAGE_KEY = "mofin-theme";
+const STORAGE_KEY = "BudgetPerso-theme";
 
 export const themeInitScript = `
 (function() {

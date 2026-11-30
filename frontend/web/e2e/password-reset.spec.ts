@@ -34,7 +34,7 @@ test.describe("password recovery", () => {
     page,
     request,
   }, testInfo) => {
-    const email = `b02-${Date.now().toString(36)}-${testInfo.project.name}@mofin.test`;
+    const email = `b02-${Date.now().toString(36)}-${testInfo.project.name}@BudgetPerso.test`;
     const oldPassword = "Original#Pass1";
     const newPassword = "Brand-New#Pass2";
 

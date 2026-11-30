@@ -163,7 +163,7 @@ export default function AcceptInvitationPage() {
     return (
       <Card title="Invitation declined">
         <Button asChild variant="outline" className={ACTION}>
-          <Link href="/dashboard">Go to MoFin</Link>
+          <Link href="/dashboard">Go to BudgetPerso</Link>
         </Button>
       </Card>
     );
@@ -174,7 +174,7 @@ export default function AcceptInvitationPage() {
       <Card title="Invitation unavailable">
         <p className="-mt-3 pb-5 text-center text-sm text-muted-foreground">Ask for a new one.</p>
         <Button asChild variant="outline" className={ACTION}>
-          <Link href="/dashboard">Go to MoFin</Link>
+          <Link href="/dashboard">Go to BudgetPerso</Link>
         </Button>
       </Card>
     );
@@ -226,7 +226,7 @@ export default function AcceptInvitationPage() {
         // Touch screens only: that's where the app is.
         <p className="mt-5 hidden text-center pointer-coarse:block">
           <a
-            href={`mofin://invitations?token=${encodeURIComponent(token)}`}
+            href={`BudgetPerso://invitations?token=${encodeURIComponent(token)}`}
             className="text-sm text-muted-foreground underline underline-offset-2"
           >
             Open in the app

@@ -8,7 +8,7 @@ import { startSession } from '@/api/session';
 import { forgetPendingSignup, pendingSignupFor } from '@/lib/pending-signup';
 
 /**
- * Opened from the web page that verified the email (mofin://verified?email=…). Signs in with the
+ * Opened from the web page that verified the email (BudgetPerso://verified?email=…). Signs in with the
  * sign-up still kept in memory; if the app was closed meanwhile, sign-in opens with the email filled.
  */
 export default function VerifiedScreen() {

@@ -9,7 +9,7 @@ import { DemoSeedModule } from '../src/demo/demo-seed.module';
 import { DemoSeeder } from '../src/demo/demo-seeder';
 
 /**
- * Seeds the demo account (demo@mofin.app) with three months of data: `npx prisma db seed [--
+ * Seeds the demo account (demo@BudgetPerso.app) with three months of data: `npx prisma db seed [--
  * --reset]`. Refused in production unless ALLOW_DEMO_SEED=true.
  */
 async function main() {

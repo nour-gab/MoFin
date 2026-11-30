@@ -166,7 +166,7 @@ export function securityMode(user: User | undefined, isLoading: boolean): Securi
 export const SECURITY_COPY: Record<Exclude<SecurityMode, 'loading'>, string> = {
   demo: "The demo has no password, and its one session ends with the demo. Create your own account to set a password and manage where you're signed in.",
   google:
-    "You sign in with Google, so there's no MoFin password to change. Your Google account's own security settings protect this sign-in.",
+    "You sign in with Google, so there's no BudgetPerso password to change. Your Google account's own security settings protect this sign-in.",
   // The web says "This one stays signed in" (the browser); on a phone it is the device.
   password: 'Changing your password signs out every other device. This one stays signed in.',
 };
@@ -243,7 +243,7 @@ export const EXPORT_FILE_TYPES: Record<ExportFormat, { mimeType: string; uti: st
 };
 
 export function fallbackExportName(format: ExportFormat): string {
-  return `mofin-export.${format}`;
+  return `BudgetPerso-export.${format}`;
 }
 
 /**

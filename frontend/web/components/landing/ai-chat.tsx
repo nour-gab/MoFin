@@ -37,7 +37,7 @@ const ASSISTANTS: Assistant[] = [
     answer: "$612.40 on food so far in October, 12% less than September. Most of it was groceries.",
     card: "spending",
     summary:
-      "Claude is asked how much was spent on food this month. It reads MoFin's monthly summary and answers $612.40 so far in October, 12% less than September: $501.04 on groceries and $111.36 eating out.",
+      "Claude is asked how much was spent on food this month. It reads BudgetPerso's monthly summary and answers $612.40 so far in October, 12% less than September: $501.04 on groceries and $111.36 eating out.",
   },
   {
     key: "chatgpt",
@@ -51,7 +51,7 @@ const ASSISTANTS: Assistant[] = [
     answer: "Yes. $9,454 of $10,000 saved, 95% of the way. At this pace you'll get there in about two weeks.",
     card: "goal",
     summary:
-      "ChatGPT is asked whether the emergency fund is on track. It reads the goal from MoFin and answers yes: $9,454 of $10,000 saved, about two weeks to go at the current pace.",
+      "ChatGPT is asked whether the emergency fund is on track. It reads the goal from BudgetPerso and answers yes: $9,454 of $10,000 saved, about two weeks to go at the current pace.",
   },
 ];
 
@@ -194,7 +194,7 @@ function ConversationView({
             {stage === THINKING && <Thinking dot={a.dot} />}
             {stage >= TOOL_CALL && (
               <motion.div initial={{ opacity: 0, y: 6 }} animate={{ opacity: 1, y: 0 }} transition={SPRING}>
-                <ToolChip verb="Read from MoFin" tool={a.tool} done={stage >= ANSWERED} />
+                <ToolChip verb="Read from BudgetPerso" tool={a.tool} done={stage >= ANSWERED} />
               </motion.div>
             )}
           </div>

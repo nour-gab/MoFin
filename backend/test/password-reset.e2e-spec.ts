@@ -42,7 +42,7 @@ describeWithDb('Password recovery (e2e)', () => {
       .send(body);
 
   const newEmail = (label: string) => {
-    const email = `b02-${runId}-${label}@mofin.test`;
+    const email = `b02-${runId}-${label}@BudgetPerso.test`;
     createdEmails.push(email);
     return email;
   };
@@ -113,7 +113,7 @@ describeWithDb('Password recovery (e2e)', () => {
   it('forgot answers 202 with the same body and similar timing for known and unknown emails', async () => {
     const known = newEmail('known');
     await registerUser(known, 'original-pass-1');
-    const unknown = `b02-${runId}-nobody@mofin.test`;
+    const unknown = `b02-${runId}-nobody@BudgetPerso.test`;
 
     const timings: Record<'known' | 'unknown', number[]> = {
       known: [],

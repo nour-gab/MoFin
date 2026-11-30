@@ -16,7 +16,7 @@ export interface LedgerPlan {
 }
 
 /**
- * MoFin's own sign convention: CREDIT adds to an account's balance, DEBIT subtracts. Only TRANSFER
+ * BudgetPerso's own sign convention: CREDIT adds to an account's balance, DEBIT subtracts. Only TRANSFER
  * posts a debit+credit pair; balances are derived, never stored.
  */
 @Injectable()

@@ -56,49 +56,50 @@
   --radius-4xl: calc(var(--radius) * 2.6);
 }
 
-/* MoFin — light mode: a daylight variant of the terminal (paper surfaces, ink, acid-lime accent). */
+/* BudgetPerso — light mode: warm ivory surfaces, deep plum ink, tangerine action accent, butter + lavender surfaces. */
 :root {
   --radius: 0.625rem;
-  --background: #fafaf9;
-  --foreground: #131313;
+  --background: #fffdf7;
+  --foreground: #373044;
   --card: #ffffff;
-  --card-foreground: #131313;
+  --card-foreground: #373044;
   --popover: #ffffff;
-  --popover-foreground: #131313;
-  --primary: #cbe600;
-  /* Lime is ~1.4:1 as text on light backgrounds; use this for text/icons. */
-  --primary-text: #4a5a00;
-  --primary-foreground: #131313;
-  --secondary: #f2f2ef;
-  --secondary-foreground: #131313;
-  --muted: #f2f2ef;
-  --muted-foreground: #5c5f5c;
-  --accent: #eef7bf;
-  --accent-foreground: #4a5a00;
+  --popover-foreground: #373044;
+  --primary: #f49a62;
+  /* Tangerine (#f49a62) is ~2.4:1 as text on light backgrounds; --primary-text is its deep, readable variant for text/icons. */
+  --primary-text: #9c4a14;
+  --primary-foreground: #373044;
+  --secondary: #f6e7a8;
+  --secondary-foreground: #373044;
+  --muted: #efe9f0;
+  --muted-foreground: #6a5f78;
+  --accent: #c9b8e8;
+  --accent-foreground: #373044;
   /* Text on its own 10-20% tint passes 4.5:1 (#d92020 only reached 4.3 and 3.6). */
   --destructive: #b91c1c;
   --destructive-foreground: #ffffff;
   --success: #5d6b00;
   --warning: #b45309;
-  --border: #e6e6e2;
-  --input: #e1e1dd;
-  --ring: #5d6b00;
-  --chart-1: #a4b800;
-  --chart-2: #2e5bff;
-  --chart-3: #d97706;
-  --chart-4: #d92020;
-  --chart-5: #6b7a00;
-  --chart-6: #6f8bff;
-  /* Neutral for de-emphasised data (past-month bars): 3.6:1 on white. */
-  --bar: #86868b;
+  --border: #d8cfe0;
+  --input: #cfc6d8;
+  --ring: #d97b46;
+  --chart-1: #f49a62;
+  --chart-2: #9c87c4;
+  --chart-3: #d9a93a;
+  --chart-4: #c0504d;
+  --chart-5: #6b8e5a;
+  --chart-6: #6b7fbf;
+  /* Plum-neutral for de-emphasised data (past-month bars): ~3.4:1 on ivory. */
+  --bar: #8e85a0;
   --sidebar: #ffffff;
-  --sidebar-foreground: #131313;
-  --sidebar-primary: #5d6b00;
-  --sidebar-primary-foreground: #fafaf9;
-  --sidebar-accent: #f2f2ef;
-  --sidebar-accent-foreground: #131313;
-  --sidebar-border: #e6e6e2;
-  --sidebar-ring: #cbe600;
+  --sidebar-foreground: #373044;
+  /* Dark tangerine: readable for sidebar icons, and as the active-item bar with ivory text (~5.7:1). */
+  --sidebar-primary: #9c4a14;
+  --sidebar-primary-foreground: #fffdf7;
+  --sidebar-accent: #efe9f0;
+  --sidebar-accent-foreground: #373044;
+  --sidebar-border: #d8cfe0;
+  --sidebar-ring: #f49a62;
   /* Elevation: a hairline, a contact shadow and a soft ambient shadow. */
   --elevation-1:
     0 0 0 1px rgba(0, 0, 0, 0.04), 0 1px 2px rgba(0, 0, 0, 0.04), 0 8px 24px -6px rgba(0, 0, 0, 0.08);
@@ -106,46 +107,47 @@
     0 0 0 1px rgba(0, 0, 0, 0.04), 0 2px 4px rgba(0, 0, 0, 0.04), 0 22px 48px -12px rgba(0, 0, 0, 0.14);
 }
 
-/* MoFin — dark mode: the signature "Terminal" look. Obsidian base, acid-lime accent, cobalt secondary. */
+/* BudgetPerso — dark mode: deep plum base, brightened tangerine accent, lavender highlights, dark butter surfaces. */
 .dark {
-  --background: #050505;
-  --foreground: #e5e2e1;
-  --card: #131313;
-  --card-foreground: #e5e2e1;
-  --popover: #1c1b1b;
-  --popover-foreground: #e5e2e1;
-  --primary: #d2f000;
-  --primary-text: #d2f000;
-  --primary-foreground: #0a0a00;
-  --secondary: #1c1b1b;
-  --secondary-foreground: #e5e2e1;
-  --muted: #1c1b1b;
-  --muted-foreground: #8e9192;
-  --accent: #20201f;
-  --accent-foreground: #d2f000;
+  --background: #17131f;
+  --foreground: #ede6df;
+  --card: #211b2c;
+  --card-foreground: #ede6df;
+  --popover: #241e30;
+  --popover-foreground: #ede6df;
+  --primary: #ffa866;
+  --primary-text: #ffa866;
+  --primary-foreground: #1b1623;
+  --secondary: #332b1c;
+  --secondary-foreground: #ede6df;
+  --muted: #221c2e;
+  --muted-foreground: #a89fb0;
+  --accent: #2e2640;
+  --accent-foreground: #d8ccec;
   --destructive: #ff5c5c;
   --destructive-foreground: #1a0505;
-  --success: #c8e600;
+  --success: #b6cf3a;
   --warning: #fbbf24;
-  --border: rgba(255, 255, 255, 0.09);
-  --input: rgba(255, 255, 255, 0.12);
-  --ring: #d2f000;
-  --chart-1: #d2f000;
-  --chart-2: #2e5bff;
-  --chart-3: #fbbf24;
-  --chart-4: #ff5c5c;
-  --chart-5: #b8c3ff;
-  --chart-6: #b8d300;
-  --bar: #76767b;
-  --sidebar: #0a0a0a;
-  --sidebar-foreground: #e5e2e1;
-  --sidebar-primary: #d2f000;
-  --sidebar-primary-foreground: #0a0a00;
-  --sidebar-accent: rgba(255, 255, 255, 0.06);
-  --sidebar-accent-foreground: #e5e2e1;
-  --sidebar-border: rgba(255, 255, 255, 0.08);
-  --sidebar-ring: #d2f000;
-  /* On black a drop shadow barely shows: lean on a hairline plus a faint top highlight. */
+  /* Solid plum hairlines (was translucent white on obsidian) for a cleaner warm base; matches colors.ts directly. */
+  --border: #2e2838;
+  --input: #383044;
+  --ring: #ffa866;
+  --chart-1: #ffa866;
+  --chart-2: #c9b8e8;
+  --chart-3: #e8c84a;
+  --chart-4: #e06b68;
+  --chart-5: #8fb36a;
+  --chart-6: #8fa0d0;
+  --bar: #5e5870;
+  --sidebar: #120e19;
+  --sidebar-foreground: #ede6df;
+  --sidebar-primary: #ffa866;
+  --sidebar-primary-foreground: #1b1623;
+  --sidebar-accent: #221c2e;
+  --sidebar-accent-foreground: #ede6df;
+  --sidebar-border: #2e2838;
+  --sidebar-ring: #ffa866;
+  /* On the deep-plum base a drop shadow barely shows: lean on a hairline plus a faint top highlight. */
   --elevation-1:
     0 0 0 1px rgba(255, 255, 255, 0.08), inset 0 1px 0 rgba(255, 255, 255, 0.05),
     0 16px 32px -12px rgba(0, 0, 0, 0.7);
@@ -273,9 +275,9 @@
       color-mix(in oklab, var(--primary) 60%, transparent),
       transparent
     );
-    animation: mofin-scan 3s linear infinite;
+    animation: BudgetPerso-scan 3s linear infinite;
   }
-  @keyframes mofin-scan {
+  @keyframes BudgetPerso-scan {
     from {
       top: 0%;
     }
@@ -366,12 +368,12 @@
 /* Higher contrast: stronger hairlines and secondary text. */
 @media (prefers-contrast: more) {
   :root {
-    --border: rgba(0, 0, 0, 0.4);
-    --muted-foreground: #3a3a3a;
+    --border: rgba(55, 48, 68, 0.4);
+    --muted-foreground: #2a2433;
   }
   .dark {
-    --border: rgba(255, 255, 255, 0.5);
-    --muted-foreground: #d4d4d4;
+    --border: rgba(237, 230, 223, 0.5);
+    --muted-foreground: #ede6df;
   }
 }
 
@@ -390,4 +392,4 @@
   ::view-transition-new(root) {
     animation: none !important;
   }
-}
+} 

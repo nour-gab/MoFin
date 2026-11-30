@@ -3,21 +3,21 @@ import type { ExpoConfig } from 'expo/config';
 // App identity: committed, not environment. The Google OAuth clients are tied to these strings.
 // Environment values (API URL, public client IDs) live in .env, see .env.example and src/config.ts.
 const config: ExpoConfig = {
-  name: 'MoFin',
-  slug: 'mofin',
+  name: 'BudgetPerso',
+  slug: 'BudgetPerso',
   owner: 'sedky02',
   version: '1.1.1',
-  scheme: 'mofin',
+  scheme: 'BudgetPerso',
   orientation: 'portrait',
   icon: './assets/images/icon.png',
   userInterfaceStyle: 'automatic',
   // Status bar: expo-status-bar in the root layout follows the theme (light icons on dark).
   ios: {
-    bundleIdentifier: 'com.sedky02.mofin',
+    bundleIdentifier: 'com.sedky02.BudgetPerso',
     supportsTablet: true,
   },
   android: {
-    package: 'com.sedky02.mofin',
+    package: 'com.sedky02.BudgetPerso',
     adaptiveIcon: {
       backgroundColor: '#D7F205', // the brand lime, behind the bars (the adaptive background image is the same colour)
       foregroundImage: './assets/images/android-icon-foreground.png',
@@ -45,13 +45,13 @@ const config: ExpoConfig = {
     [
       'expo-speech-recognition',
       {
-        microphonePermission: 'MoFin listens when you hold Add or tap the mic, to turn what you say into a question or a draft.',
-        speechRecognitionPermission: 'MoFin turns what you say into text to answer your question or draft a transaction.',
+        microphonePermission: 'BudgetPerso listens when you hold Add or tap the mic, to turn what you say into a question or a draft.',
+        speechRecognitionPermission: 'BudgetPerso turns what you say into text to answer your question or draft a transaction.',
       },
     ],
     // Adds the Android backup rules that keep the stored session out of cloud backups and device transfers.
     'expo-secure-store',
-    // Android-only widgets: the app pushes their data (widget-sync.ts); adding one opens MoFin to
+    // Android-only widgets: the app pushes their data (widget-sync.ts); adding one opens BudgetPerso to
     // configure it. Relies on patches/expo-widgets+*.patch, so changes need a new build.
     [
       'expo-widgets',
@@ -106,7 +106,7 @@ const config: ExpoConfig = {
         ],
       },
     ],
-    // The activity that opens MoFin's widget setup when a widget is added (see above).
+    // The activity that opens BudgetPerso's widget setup when a widget is added (see above).
     './plugins/with-widget-configure',
     [
       'expo-splash-screen',
@@ -123,7 +123,7 @@ const config: ExpoConfig = {
     reactCompiler: true,
   },
   extra: {
-    // The id `eas init` printed for @sedky02/mofin. It is an identifier, not a secret, so it is committed.
+    // The id `eas init` printed for @sedky02/BudgetPerso. It is an identifier, not a secret, so it is committed.
     eas: { projectId: "2b264808-719e-4df5-b114-e7d9be34554b" },
   },
 };

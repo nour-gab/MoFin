@@ -1,4 +1,4 @@
-// `mofin://` links may only open a screen (detail, add form, an invitation, widget targets), never
+// `BudgetPerso://` links may only open a screen (detail, add form, an invitation, widget targets), never
 // settings or delete or anything that writes. The signed-out guard is in the root layout.
 export const HOME_PATH = '/';
 
@@ -31,7 +31,7 @@ export function safeDeepLinkPath(path: string): string {
   let pathname = path;
   let query = '';
   try {
-    // `mofin://transactions/abc` arrives as a full URL on some platforms and as a path on others.
+    // `BudgetPerso://transactions/abc` arrives as a full URL on some platforms and as a path on others.
     const afterScheme = path.replace(/^[a-z][a-z0-9+.-]*:\/\//i, '');
     pathname = afterScheme.split(/[?#]/)[0] ?? '';
     query = afterScheme.match(/\?([^#]*)/)?.[1] ?? '';

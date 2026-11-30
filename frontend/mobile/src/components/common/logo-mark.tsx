@@ -5,7 +5,7 @@ const BRAND_LIME = '#d7f205';
 const BRAND_INK = '#11120d';
 
 /**
- * MoFin's mark: the "bar M" (three bars from the balance chart, tallest last for the current month)
+ * BudgetPerso's mark: the "bar M" (three bars from the balance chart, tallest last for the current month)
  * on a lime tile. Same drawing as the web's `LogoMark` and `app/icon.svg`.
  */
 export function LogoMark({ size = 32 }: { size?: number }) {

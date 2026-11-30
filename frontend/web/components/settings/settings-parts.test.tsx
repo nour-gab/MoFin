@@ -110,7 +110,7 @@ describe("ThemeSetting", () => {
     expect(dark.getAttribute("aria-pressed")).toBe("true");
     expect(light.getAttribute("aria-pressed")).toBe("false");
     expect(document.documentElement.classList.contains("dark")).toBe(true);
-    expect(localStorage.getItem("mofin-theme")).toBe("dark");
+    expect(localStorage.getItem("BudgetPerso-theme")).toBe("dark");
     fireEvent.click(light);
     expect(document.documentElement.classList.contains("dark")).toBe(false);
   });

@@ -14,15 +14,15 @@ const COPY: Record<PrefetchFailureKind, { title: string; description: string }> 
   },
   server: {
     title: "Couldn't load your dashboard",
-    description: "MoFin's server had a problem loading your dashboard.",
+    description: "BudgetPerso's server had a problem loading your dashboard.",
   },
   timeout: {
-    title: "MoFin is slow right now",
-    description: "MoFin is taking too long to respond.",
+    title: "BudgetPerso is slow right now",
+    description: "BudgetPerso is taking too long to respond.",
   },
   unreachable: {
     title: "You appear to be offline",
-    description: "Can't reach MoFin right now. Check your connection and try again.",
+    description: "Can't reach BudgetPerso right now. Check your connection and try again.",
   },
 };
 

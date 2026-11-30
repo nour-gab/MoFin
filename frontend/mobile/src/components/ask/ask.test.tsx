@@ -95,7 +95,7 @@ describe('AssistantMessage', () => {
         }}
       />,
     );
-    expect(screen.getByLabelText('MoFin: Rent is the biggest.')).toBeTruthy();
+    expect(screen.getByLabelText('BudgetPerso: Rent is the biggest.')).toBeTruthy();
     expect(screen.getByText(/Looked at monthly summary/)).toBeTruthy();
     expect(screen.getByText('Rent · 80%', { includeHiddenElements: true })).toBeTruthy();
   });

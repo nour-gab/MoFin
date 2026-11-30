@@ -26,7 +26,7 @@ export default function GlobalError({ error, unstable_retry }: { error: Error & 
       >
         <h1 style={{ fontSize: "1.25rem", fontWeight: 600 }}>Something went wrong</h1>
         <p style={{ color: "#666", maxWidth: "24rem" }}>
-          MoFin hit an unexpected error and couldn&apos;t load. Please try again.
+          BudgetPerso hit an unexpected error and couldn&apos;t load. Please try again.
         </p>
         <button
           onClick={unstable_retry}

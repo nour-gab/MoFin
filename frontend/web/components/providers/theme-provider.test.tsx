@@ -40,7 +40,7 @@ describe("ThemeProvider", () => {
   });
 
   it("reads the stored theme", () => {
-    localStorage.setItem("mofin-theme", "dark");
+    localStorage.setItem("BudgetPerso-theme", "dark");
     expect(renderProbe().textContent).toBe("dark");
   });
 
@@ -48,7 +48,7 @@ describe("ThemeProvider", () => {
     const button = renderProbe();
     await userEvent.click(button);
     expect(button.textContent).toBe("dark");
-    expect(localStorage.getItem("mofin-theme")).toBe("dark");
+    expect(localStorage.getItem("BudgetPerso-theme")).toBe("dark");
     expect(document.documentElement.classList.contains("dark")).toBe(true);
     expect(document.documentElement.style.colorScheme).toBe("dark");
   });

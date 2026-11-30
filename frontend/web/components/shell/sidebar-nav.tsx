@@ -27,7 +27,7 @@ export function SidebarNav({
   return (
     <div className={cn("flex h-full flex-col gap-2 bg-sidebar py-4", collapsed ? "px-2" : "px-3")}>
       <div className={cn("flex py-2", collapsed ? "flex-col items-center gap-3" : "items-center justify-between gap-2 px-2")}>
-        <Link href="/dashboard" onClick={onNavigate} aria-label="MoFin home">
+        <Link href="/dashboard" onClick={onNavigate} aria-label="BudgetPerso home">
           <Logo showText={!collapsed} />
         </Link>
         {onToggleCollapsed && (

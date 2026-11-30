@@ -47,7 +47,7 @@ export function SecurityCard({ user, isLoading }: { user?: User; isLoading: bool
     : user?.isDemo
       ? "The demo has no password, and its one session ends with the demo. Create your own account to set a password and manage where you're signed in."
       : user?.hasPassword === false
-        ? "You sign in with Google, so there's no MoFin password to change. Your Google account's own security settings protect this sign-in."
+        ? "You sign in with Google, so there's no BudgetPerso password to change. Your Google account's own security settings protect this sign-in."
         : "Changing your password signs out every other device. This one stays signed in.";
   const hasPassword = !isLoading && !user?.isDemo && user?.hasPassword !== false;
 

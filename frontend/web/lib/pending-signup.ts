@@ -3,7 +3,7 @@ import { PENDING_INVITE_KEY } from "@/lib/account-sharing";
 
 // Where to go once the email is verified: the link usually opens in a new tab, which has lost the
 // sign-up page's query string.
-const CONTINUE_KEY = "mofin_after_verify";
+const CONTINUE_KEY = "BudgetPerso_after_verify";
 
 interface Continuation {
   next?: string;

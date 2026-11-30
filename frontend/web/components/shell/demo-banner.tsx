@@ -27,7 +27,7 @@ export function DemoBanner() {
       className="flex flex-wrap items-center justify-center gap-x-3 gap-y-1 border-b border-border bg-accent px-4 py-2 text-center text-sm text-accent-foreground"
     >
       <span>
-        You&apos;re trying MoFin with sample data.
+        You&apos;re trying BudgetPerso with sample data.
         {left ? ` This demo is deleted in ${left}.` : " This demo has ended."}
       </span>
       <button

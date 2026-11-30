@@ -4,7 +4,7 @@ const input = {
   inviter: 'Sam',
   accountName: 'Joint',
   role: 'EDITOR' as const,
-  link: 'https://mofin.app/invitations/accept#token=abc',
+  link: 'https://BudgetPerso.app/invitations/accept#token=abc',
 };
 
 describe('invitationEmail', () => {

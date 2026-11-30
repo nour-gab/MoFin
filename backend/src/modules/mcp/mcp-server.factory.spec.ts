@@ -67,7 +67,7 @@ describe('MCP tool registration', () => {
       });
     });
 
-    it('says no tool reaches outside MoFin, and every tool has annotations', async () => {
+    it('says no tool reaches outside BudgetPerso, and every tool has annotations', async () => {
       const tools = await listedTools();
       expect(tools).toHaveLength(MCP_TOOLS.length);
       for (const tool of tools) {

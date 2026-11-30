@@ -10,12 +10,12 @@ describe('connect model', () => {
   it('builds the Claude link with the name and URL encoded', () => {
     const link = claudeDeepLink('https://api.test/api/v1/mcp');
     expect(link).toContain('connectorUrl=https%3A%2F%2Fapi.test%2Fapi%2Fv1%2Fmcp');
-    expect(link).toContain('connectorName=MoFin%20%E2%80%94%20Monitor%20your%20Finances');
+    expect(link).toContain('connectorName=BudgetPerso%20%E2%80%94%20Monitor%20your%20Finances');
     expect(claudeDeepLink('')).toBe('');
   });
 
   it('writes the Gemini CLI config', () => {
-    expect(JSON.parse(geminiCliConfig('https://x/mcp'))).toEqual({ mcpServers: { mofin: { url: 'https://x/mcp' } } });
+    expect(JSON.parse(geminiCliConfig('https://x/mcp'))).toEqual({ mcpServers: { BudgetPerso: { url: 'https://x/mcp' } } });
   });
 
   it('hides the connector for the demo or a server without a URL', () => {

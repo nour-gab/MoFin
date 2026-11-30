@@ -211,7 +211,7 @@ export function AskView() {
 
         {/* Announces the answer politely: it arrives after a few seconds. */}
         <p role="status" aria-live="polite" className="sr-only">
-          {send.isPending ? "MoFin is looking at your data." : ""}
+          {send.isPending ? "BudgetPerso is looking at your data." : ""}
         </p>
 
         {/* The question box is docked into the bottom of the card: part of it, not floating over it.

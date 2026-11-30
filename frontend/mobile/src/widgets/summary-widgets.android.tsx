@@ -99,9 +99,9 @@ export const WeeklySummaryWidget = createWidget<SummaryWidgetProps>('WeeklySumma
   expenses: '',
   updated: '',
   note: '',
-  message: 'Open MoFin to load this week.',
-  openUrl: 'mofin://dashboard',
-  refreshUrl: 'mofin://refresh?to=dashboard',
+  message: 'Open BudgetPerso to load this week.',
+  openUrl: 'BudgetPerso://dashboard',
+  refreshUrl: 'BudgetPerso://refresh?to=dashboard',
 });
 
 export const MonthlySummaryWidget = createWidget<SummaryWidgetProps>('MonthlySummary', SummaryWidget, {
@@ -113,7 +113,7 @@ export const MonthlySummaryWidget = createWidget<SummaryWidgetProps>('MonthlySum
   expenses: '',
   updated: '',
   note: '',
-  message: 'Open MoFin to load this month.',
-  openUrl: 'mofin://dashboard',
-  refreshUrl: 'mofin://refresh?to=dashboard',
+  message: 'Open BudgetPerso to load this month.',
+  openUrl: 'BudgetPerso://dashboard',
+  refreshUrl: 'BudgetPerso://refresh?to=dashboard',
 });

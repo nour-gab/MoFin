@@ -17,6 +17,6 @@ describe('More menu', () => {
   it('explains the screen while counts load or are zero', () => {
     expect(moreSubtitle('/accounts', {})).toBe('Cash, bank, savings, crypto');
     expect(moreSubtitle('/goals', { activeGoals: 0 })).toBe('Save, earn or spend less');
-    expect(moreSubtitle('/connect', {})).toBe('Use MoFin from your assistant');
+    expect(moreSubtitle('/connect', {})).toBe('Use BudgetPerso from your assistant');
   });
 });

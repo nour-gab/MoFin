@@ -18,7 +18,7 @@ import { handleApiError } from '@/core/form-errors';
 import { AUTH_COPY, forgotSchema, type ForgotValues } from '@/lib/auth-forms';
 import { Mail } from '@/lib/icons';
 
-// The emailed link opens the MoFin website's reset page (the backend builds it from the web URL),
+// The emailed link opens the BudgetPerso website's reset page (the backend builds it from the web URL),
 // where the new password is chosen. The app has no reset screen of its own.
 export default function ForgotPasswordScreen() {
   const router = useRouter();
@@ -111,7 +111,7 @@ export default function ForgotPasswordScreen() {
         </View>
 
         <Text className="text-center text-[13px] leading-5 text-muted-foreground">
-          The link opens the MoFin website, where you choose the new password. Then come back and sign in.
+          The link opens the BudgetPerso website, where you choose the new password. Then come back and sign in.
         </Text>
 
         <Button variant="ghost" className="mt-4 min-h-11" onPress={() => router.replace('/login')}>

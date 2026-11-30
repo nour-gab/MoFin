@@ -7,8 +7,8 @@ import { DASHBOARD_RECENT_LIMIT } from "@/core/dashboard-scope";
 import type { Account } from "@/core/types";
 import { currentSetupStep, shouldNudgeAssistant, type SetupStep } from "@/core/onboarding";
 
-const SKIPPED_KEY = "mofin-setup-skipped";
-const NUDGE_CLOSED_KEY = "mofin-assistant-nudge-closed";
+const SKIPPED_KEY = "BudgetPerso-setup-skipped";
+const NUDGE_CLOSED_KEY = "BudgetPerso-assistant-nudge-closed";
 
 export type SetupState =
   | { status: "off" }

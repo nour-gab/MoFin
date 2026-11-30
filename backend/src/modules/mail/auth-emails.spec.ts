@@ -4,12 +4,12 @@ import {
   verificationEmail,
 } from './auth-emails';
 
-const link = 'https://mofin.app/verify-email#token=abc';
+const link = 'https://BudgetPerso.app/verify-email#token=abc';
 
 describe('auth emails', () => {
   const all = [
     verificationEmail({ email: 'a@b.com', link }),
-    accountExistsEmail({ email: 'a@b.com', webUrl: 'https://mofin.app' }),
+    accountExistsEmail({ email: 'a@b.com', webUrl: 'https://BudgetPerso.app' }),
     passwordResetEmail({ email: 'a@b.com', link, minutes: 30 }),
   ];
 
@@ -19,8 +19,8 @@ describe('auth emails', () => {
     expect(verify.html).toContain(`href="${link}"`);
     expect(reset.text).toContain(link);
     expect(reset.html).toContain(`href="${link}"`);
-    expect(exists.html).toContain('href="https://mofin.app/login"');
-    expect(exists.html).toContain('href="https://mofin.app/forgot-password"');
+    expect(exists.html).toContain('href="https://BudgetPerso.app/login"');
+    expect(exists.html).toContain('href="https://BudgetPerso.app/forgot-password"');
   });
 
   it('say how long the link lasts', () => {

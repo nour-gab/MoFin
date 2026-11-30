@@ -16,7 +16,7 @@ export function Logo({
       <LogoMark className="size-8" />
       {showText && (
         <span className="font-wordmark text-2xl leading-none font-semibold tracking-[-0.04em] text-brand-ink dark:text-brand-lime">
-          MoFin
+          BudgetPerso
         </span>
       )}
     </span>

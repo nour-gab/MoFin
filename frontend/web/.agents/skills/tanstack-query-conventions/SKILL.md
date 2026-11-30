@@ -1,6 +1,6 @@
 ---
 name: tanstack-query-conventions
-description: TanStack Query v5 conventions for MoFin — query-key factory, per-domain stale times, standard hook shapes, invalidation rules, infinite queries, optimistic updates, and Next.js 16 server prefetch with HydrationBoundary. Use for any hooks/*.ts file or query-key work.
+description: TanStack Query v5 conventions for BudgetPerso — query-key factory, per-domain stale times, standard hook shapes, invalidation rules, infinite queries, optimistic updates, and Next.js 16 server prefetch with HydrationBoundary. Use for any hooks/*.ts file or query-key work.
 ---
 
 # TanStack Query v5 conventions

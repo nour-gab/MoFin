@@ -32,7 +32,7 @@ describe('JwtStrategy MCP token isolation', () => {
     expect(() =>
       jwt.verify(mcpToken, WEB_SECRET, {
         issuer: ISSUER,
-        audience: 'mofin-web',
+        audience: 'BudgetPerso-web',
       }),
     ).toThrow();
   });

@@ -21,7 +21,7 @@ describe('Setup', () => {
   it('step 1: greets by first name, shows the account form, offers no skip', async () => {
     await render(<Setup step="account" accounts={[]} skip={() => {}} name="  Alex Demo " />);
     expect(screen.getByText('Add your first account')).toBeTruthy();
-    expect(screen.getByText(/^Welcome to MoFin, Alex\./)).toBeTruthy();
+    expect(screen.getByText(/^Welcome to BudgetPerso, Alex\./)).toBeTruthy();
     expect(screen.getByText('Step 1 of 2')).toBeTruthy();
     expect(screen.getByLabelText('Add your first account')).toBeTruthy();
     expect(screen.queryByText('Skip for now')).toBeNull();
@@ -29,7 +29,7 @@ describe('Setup', () => {
 
   it('works without a name', async () => {
     await render(<Setup step="account" accounts={[]} skip={() => {}} />);
-    expect(screen.getByText(/^Welcome to MoFin\./)).toBeTruthy();
+    expect(screen.getByText(/^Welcome to BudgetPerso\./)).toBeTruthy();
   });
 
   it('step 2: confirms the account, embeds the compact transaction form, and can be skipped', async () => {

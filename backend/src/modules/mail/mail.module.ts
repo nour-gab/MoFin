@@ -21,7 +21,7 @@ export function createMailSender(config: ConfigService): MailSender {
       secure: String(config.get('SMTP_SECURE', 'false')) === 'true',
       user: config.get<string>('SMTP_USER') || undefined,
       pass: config.get<string>('SMTP_PASS') || undefined,
-      from: config.get<string>('MAIL_FROM', 'MoFin <no-reply@mofin.local>'),
+      from: config.get<string>('MAIL_FROM', 'BudgetPerso <no-reply@BudgetPerso.local>'),
     });
   }
   const captureDir = config.get<string>('MAIL_CAPTURE_DIR');

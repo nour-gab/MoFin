@@ -1,5 +1,5 @@
 /**
- * For specs needing real Postgres: TEST_DATABASE_URL=postgresql://…/mofin_test npm run test:db
+ * For specs needing real Postgres: TEST_DATABASE_URL=postgresql://…/BudgetPerso_test npm run test:db
  * Anything but a local database named `*_test` is refused.
  */
 export function testDatabaseUrl(): string {

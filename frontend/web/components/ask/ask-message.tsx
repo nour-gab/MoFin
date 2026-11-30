@@ -115,7 +115,7 @@ export function AssistantMessage({ message }: { message: AiChatMessage }) {
       <AssistantAvatar />
       <div className="min-w-0 flex-1 space-y-3">
         <div className="text-[0.9375rem] leading-relaxed">
-          <span className="sr-only">MoFin: </span>
+          <span className="sr-only">BudgetPerso: </span>
           <RichText text={message.content} />
         </div>
         {message.charts.length > 0 && (

@@ -13,8 +13,8 @@ export const GOOGLE_MESSAGES = {
   // Copy shared with the web (frontend/web/lib/auth-feedback.ts).
   failed: "Google sign-in didn't finish — try again or use email.",
   unconfigured: "Google sign-in isn't available right now — sign in with email instead.",
-  web: 'Google sign-in works in the MoFin app. Here, use your email instead.',
-  needsBuild: 'Google sign-in needs the MoFin app build, not Expo Go. Use your email instead.',
+  web: 'Google sign-in works in the BudgetPerso app. Here, use your email instead.',
+  needsBuild: 'Google sign-in needs the BudgetPerso app build, not Expo Go. Use your email instead.',
 } as const;
 
 let cached: GoogleModule | null | undefined;

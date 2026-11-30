@@ -5,7 +5,7 @@ import { expect, test, type Locator, type Page } from "@playwright/test";
 
 test.use({ locale: "en-US" });
 
-const ACTIVE_ACCOUNT_COOKIE = "mofin-active-account";
+const ACTIVE_ACCOUNT_COOKIE = "BudgetPerso-active-account";
 
 type SearchTx = {
   type: "INCOME" | "EXPENSE" | "TRANSFER";
@@ -179,7 +179,7 @@ test.describe("monthly summary currency (UX fixture)", () => {
 test.describe("monthly summary currency (one active currency, archived EUR activity)", () => {
   test.use({ storageState: { cookies: [], origins: [] } });
 
-  const EMAIL = "b06-summary-currency@mofin.test";
+  const EMAIL = "b06-summary-currency@BudgetPerso.test";
   const PASSWORD = "SummaryCurrency#2026";
   const TND_ACCOUNT = "B06 Dinar";
   const EUR_ACCOUNT = "B06 Old euros";

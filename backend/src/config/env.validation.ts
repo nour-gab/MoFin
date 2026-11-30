@@ -74,7 +74,7 @@ const envSchema = z
     EXPO_PUSH_ENABLED: z.enum(['true', 'false']).default('false'),
     // Only needed when "Enhanced Security for Push Notifications" is on for the Expo project.
     EXPO_ACCESS_TOKEN: z.string().min(1).optional(),
-    MAIL_FROM: z.string().min(1).default('MoFin <no-reply@mofin.local>'),
+    MAIL_FROM: z.string().min(1).default('BudgetPerso <no-reply@BudgetPerso.local>'),
     // Development/test only: writes each email as a JSON file so local e2e tests can read the
     // links.
     MAIL_CAPTURE_DIR: z.string().min(1).optional(),

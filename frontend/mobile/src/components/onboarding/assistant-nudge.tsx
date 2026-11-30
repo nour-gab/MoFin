@@ -6,7 +6,7 @@ import { Icon } from '@/components/ui/icon';
 import { Text } from '@/components/ui/text';
 import { Plug, X } from '@/lib/icons';
 
-/** One quiet line on the dashboard, after setup: the AI assistants are what sets MoFin apart. */
+/** One quiet line on the dashboard, after setup: the AI assistants are what sets BudgetPerso apart. */
 export function AssistantNudge({ onClose }: { onClose: () => void }) {
   return (
     <View accessibilityLabel="Connect an assistant" className="flex-row flex-wrap items-center gap-x-3 gap-y-2 rounded-xl bg-card py-2 pl-4 pr-1 shadow-sm shadow-black/5">

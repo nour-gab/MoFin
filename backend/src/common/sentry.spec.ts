@@ -11,7 +11,7 @@ describe('scrubSentryEvent', () => {
         cookies: { access_token: 't' },
         headers: {
           Authorization: 'Bearer abc',
-          'x-mofin-bff-secret': 's',
+          'x-BudgetPerso-bff-secret': 's',
           'user-agent': 'jest',
         },
       },

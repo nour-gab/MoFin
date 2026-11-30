@@ -46,8 +46,8 @@ next-env.d.ts
 .mcp.json
 
 # logo design files (pages, runtime, uploads); only the official SVGs in assets/ are kept
-/public/MoFin-logo-concepts/*
-!/public/MoFin-logo-concepts/assets/
+/public/BudgetPerso-logo-concepts/*
+!/public/BudgetPerso-logo-concepts/assets/
 
 # e2e (credentials, screenshots, reports)
 /e2e/.auth/

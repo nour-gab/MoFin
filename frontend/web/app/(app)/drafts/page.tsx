@@ -17,7 +17,7 @@ export default function DraftsPage() {
     <div className="mx-auto max-w-2xl">
       <PageHeader
         title="Drafts"
-        description="Describe what you spent or earned. Review what MoFin understood. Approve to record."
+        description="Describe what you spent or earned. Review what BudgetPerso understood. Approve to record."
       />
 
       <DraftComposer />
@@ -27,7 +27,7 @@ export default function DraftsPage() {
         className="mt-3 flex items-center gap-2 rounded-xl px-3 py-2 text-sm text-muted-foreground transition-colors hover:bg-secondary/60 hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring pointer-coarse:min-h-11"
       >
         <MessageCircle className="size-4 shrink-0" aria-hidden />
-        <span className="flex-1">Have a question about your money? Ask MoFin</span>
+        <span className="flex-1">Have a question about your money? Ask BudgetPerso</span>
         <ArrowRight className="size-4 shrink-0" aria-hidden />
       </Link>
 

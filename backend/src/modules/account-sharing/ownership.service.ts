@@ -261,9 +261,9 @@ export class OwnershipService {
       });
       await this.mail.send({
         to: email,
-        subject: 'You now own an account on MoFin',
-        text: `You are now the owner of the account "${accountName}" on MoFin. You can manage its members in the app.`,
-        html: `<p>You are now the owner of the account "${escapeHtml(accountName)}" on MoFin. You can manage its members in the app.</p>`,
+        subject: 'You now own an account on BudgetPerso',
+        text: `You are now the owner of the account "${accountName}" on BudgetPerso. You can manage its members in the app.`,
+        html: `<p>You are now the owner of the account "${escapeHtml(accountName)}" on BudgetPerso. You can manage its members in the app.</p>`,
       });
     } catch (error) {
       this.logger.warn(

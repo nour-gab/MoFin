@@ -23,9 +23,9 @@ const geist = Geist({
 });
 
 export const metadata: Metadata = {
-  title: { default: "MoFin", template: "%s · MoFin" },
+  title: { default: "BudgetPerso", template: "%s · BudgetPerso" },
   description:
-    "MoFin is an AI-native personal finance app. Talk to it; it keeps a precise, ledger-first record.",
+    "BudgetPerso is an AI-native personal finance app. Talk to it; it keeps a precise, ledger-first record.",
 };
 
 export default function RootLayout({

@@ -8,7 +8,7 @@ test.describe("settings delete account", () => {
   test.use({ storageState: { cookies: [], origins: [] } });
 
   test("delete a throwaway account from the danger zone", async ({ page }, testInfo) => {
-    const email = `b23c-${Date.now().toString(36)}-${testInfo.project.name}@mofin.test`;
+    const email = `b23c-${Date.now().toString(36)}-${testInfo.project.name}@BudgetPerso.test`;
     const password = "Throwaway#Pass1";
 
     const registered = await page.request.post("/api/auth/register", { data: { email, password } });

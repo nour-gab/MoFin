@@ -14,7 +14,7 @@ import { getQueryClient } from '@/lib/query-client';
 import { resetToasts } from '@/lib/toast';
 
 export const API = 'https://api.test/api/v1';
-export const REFRESH_KEY = 'mofin.refreshToken';
+export const REFRESH_KEY = 'BudgetPerso.refreshToken';
 export const secure = SecureStore as unknown as { __store: Map<string, string> };
 
 export type Call = { path: string; method: string; auth?: string; body?: unknown };

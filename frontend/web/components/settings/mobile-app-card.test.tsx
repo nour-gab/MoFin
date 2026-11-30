@@ -14,8 +14,8 @@ vi.mock("@/hooks/useAppRelease", () => ({
 const android = {
   version: "1.0.3",
   build: 12,
-  url: "https://example.com/mofin.apk",
-  legacyUrl: "https://example.com/mofin-legacy.apk",
+  url: "https://example.com/BudgetPerso.apk",
+  legacyUrl: "https://example.com/BudgetPerso-legacy.apk",
   notes: ["Update banner", "Faster sync"],
   publishedAt: "2026-11-09T10:00:00Z",
 };

@@ -1,4 +1,4 @@
-// Opens MoFin when a home screen widget is added so the user picks what it shows (an account for
+// Opens BudgetPerso when a home screen widget is added so the user picks what it shows (an account for
 // summaries, goals for Goals), via a widget "configure" activity named in the widget's info XML.
 const { AndroidConfig, withAndroidManifest, withDangerousMod } = require('expo/config-plugins');
 const fs = require('fs');

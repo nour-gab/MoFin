@@ -8,7 +8,7 @@ const API = process.env.BACKEND_URL ?? "http://localhost:3000/api/v1";
 const PASSWORD = "Empty#Dash1pass";
 
 async function newUser(request: APIRequestContext, tag: string, project: string) {
-  const email = `b25-${tag}-${Date.now().toString(36)}-${project}@mofin.test`;
+  const email = `b25-${tag}-${Date.now().toString(36)}-${project}@BudgetPerso.test`;
   const registered = await request.post(`${API}/auth/register`, { data: { email, password: PASSWORD } });
   expect(registered.ok(), `register failed with ${registered.status()}`).toBeTruthy();
   // Through the BFF with the page's own request context, so the session cookies reach the page.

@@ -56,7 +56,7 @@ async function bootstrap() {
   // The API reference lists every route, so production doesn't serve it.
   if (config.get<string>('NODE_ENV') !== 'production') {
     const swaggerConfig = new DocumentBuilder()
-      .setTitle('MoFin API')
+      .setTitle('BudgetPerso API')
       .setDescription('AI-native personal finance backend')
       .setVersion('0.1.0')
       .addBearerAuth(

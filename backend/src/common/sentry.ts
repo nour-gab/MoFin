@@ -1,6 +1,6 @@
 import * as Sentry from '@sentry/node';
 
-const SECRET_HEADERS = ['authorization', 'cookie', 'x-mofin-bff-secret'];
+const SECRET_HEADERS = ['authorization', 'cookie', 'x-BudgetPerso-bff-secret'];
 
 /**
  * Error reports carry no request body (it may hold a password or an AI provider key) and no

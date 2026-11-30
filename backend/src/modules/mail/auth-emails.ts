@@ -13,25 +13,25 @@ export function verificationEmail({
   link: string;
 }): AuthEmail {
   return {
-    subject: 'Verify your MoFin email',
+    subject: 'Verify your BudgetPerso email',
     text: [
-      `Confirm ${email} to finish creating your MoFin account.`,
+      `Confirm ${email} to finish creating your BudgetPerso account.`,
       '',
       'Open this link within 24 hours (it works once):',
       link,
       '',
-      "Didn't sign up for MoFin? Ignore this email and the account won't be activated.",
+      "Didn't sign up for BudgetPerso? Ignore this email and the account won't be activated.",
     ].join('\n'),
     html: minimalEmail({
-      title: 'Verify your MoFin email',
-      preheader: 'One tap to finish creating your MoFin account.',
+      title: 'Verify your BudgetPerso email',
+      preheader: 'One tap to finish creating your BudgetPerso account.',
       eyebrow: 'New account',
       heading: 'Verify your email',
-      bodyHtml: `Confirm ${emailStrong(escapeHtml(email))} to finish creating your MoFin account.`,
+      bodyHtml: `Confirm ${emailStrong(escapeHtml(email))} to finish creating your BudgetPerso account.`,
       button: { label: 'Verify my email', href: link },
       meta: 'Expires in 24 hours · works once',
       footnote:
-        "Didn't sign up for MoFin? Ignore this email and the account won't be activated.",
+        "Didn't sign up for BudgetPerso? Ignore this email and the account won't be activated.",
     }),
   };
 }
@@ -47,9 +47,9 @@ export function accountExistsEmail({
   const signIn = `${webUrl}/login`;
   const reset = `${webUrl}/forgot-password`;
   return {
-    subject: 'You already have a MoFin account',
+    subject: 'You already have a BudgetPerso account',
     text: [
-      `Someone tried to create a MoFin account with ${email}, but you already have one.`,
+      `Someone tried to create a BudgetPerso account with ${email}, but you already have one.`,
       '',
       `Sign in: ${signIn}`,
       `Forgot your password? Reset it: ${reset}`,
@@ -57,11 +57,11 @@ export function accountExistsEmail({
       "If this wasn't you, you can ignore this email. Nothing has changed.",
     ].join('\n'),
     html: minimalEmail({
-      title: 'You already have a MoFin account',
+      title: 'You already have a BudgetPerso account',
       preheader: 'Someone tried to sign up with this email. Sign in instead.',
       eyebrow: 'Sign-up attempt',
       heading: 'You already have an account',
-      bodyHtml: `Someone just tried to create a MoFin account with ${emailStrong(escapeHtml(email))}. You don’t need a new one: sign in to the one you have.`,
+      bodyHtml: `Someone just tried to create a BudgetPerso account with ${emailStrong(escapeHtml(email))}. You don’t need a new one: sign in to the one you have.`,
       button: { label: 'Sign in', href: signIn },
       meta: 'Your account and its data are unchanged.',
       noteHtml: `Forgot your password? ${emailLink(reset, 'Reset it')}`,
@@ -80,9 +80,9 @@ export function passwordResetEmail({
   minutes: number;
 }): AuthEmail {
   return {
-    subject: 'Reset your MoFin password',
+    subject: 'Reset your BudgetPerso password',
     text: [
-      `Someone asked to reset the password for the MoFin account ${email}.`,
+      `Someone asked to reset the password for the BudgetPerso account ${email}.`,
       '',
       `Open this link within ${minutes} minutes to choose a new password (it works once):`,
       link,
@@ -90,7 +90,7 @@ export function passwordResetEmail({
       "Didn't ask for this? Ignore this email and your password won't change.",
     ].join('\n'),
     html: minimalEmail({
-      title: 'Reset your MoFin password',
+      title: 'Reset your BudgetPerso password',
       preheader: `Choose a new password within ${minutes} minutes.`,
       eyebrow: 'Password reset',
       heading: 'Reset your password',

@@ -27,7 +27,7 @@ export const AI_PROVIDER_COPY = {
   keyHelp:
     'Your key is encrypted on our server and used only to send your own requests to the provider you chose. It is never shown again, only its last four characters. Remove it here at any time.',
   fallbackHelp:
-    "If your provider refuses your key or is down, MoFin can answer that one request with its own shared assistant (hosted on Groq). Your question and the figures it needs then go to that service instead of the provider you chose. Turn this off to see an error instead.",
+    "If your provider refuses your key or is down, BudgetPerso can answer that one request with its own shared assistant (hosted on Groq). Your question and the figures it needs then go to that service instead of the provider you chose. Turn this off to see an error instead.",
   demo: 'Not available in the demo. Create your own account to use your own AI key.',
   unavailable: "Storing your own key isn't set up on this server.",
 } as const;
@@ -126,7 +126,7 @@ export function AiProviderSection() {
           <View className="overflow-hidden rounded-xl border border-border">
             <View className="min-h-14 flex-row items-center gap-3 p-3">
               <View className="min-w-0 flex-1">
-                <Text className="text-sm font-medium">MoFin assistant</Text>
+                <Text className="text-sm font-medium">BudgetPerso assistant</Text>
                 <Text className="text-xs text-muted-foreground">Shared, no key needed</Text>
               </View>
               {sharedActive ? (
@@ -136,7 +136,7 @@ export function AiProviderSection() {
                   variant="outline"
                   className="min-h-11"
                   disabled={update.isPending}
-                  accessibilityLabel="Use MoFin assistant"
+                  accessibilityLabel="Use BudgetPerso assistant"
                   onPress={() => update.mutate({ activeProvider: null })}>
                   <Text>Use</Text>
                 </Button>
@@ -198,7 +198,7 @@ export function AiProviderSection() {
             <View className="min-h-11 flex-row items-center justify-between gap-3">
               <View className="min-w-0 flex-1 flex-row items-center">
                 <Text nativeID="ai-fallback-label" className="shrink text-sm font-medium">
-                  If my key fails, use MoFin&apos;s shared assistant
+                  If my key fails, use BudgetPerso&apos;s shared assistant
                 </Text>
                 <HelpHint label="What the fallback sends">{AI_PROVIDER_COPY.fallbackHelp}</HelpHint>
               </View>
@@ -220,7 +220,7 @@ export function AiProviderSection() {
         title={`Remove your ${toRemove?.label ?? ''} key?`}
         description={
           toRemove && data?.activeProvider === toRemove.provider
-            ? "Questions will go back to MoFin's shared assistant. You can add a key again later."
+            ? "Questions will go back to BudgetPerso's shared assistant. You can add a key again later."
             : 'You can add a key again later.'
         }
         confirmLabel="Remove"

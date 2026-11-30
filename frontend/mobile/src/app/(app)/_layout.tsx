@@ -30,13 +30,13 @@ export default function AppLayout() {
           <Stack.Screen name="categories/index" options={{ title: 'Categories' }} />
           <Stack.Screen name="goals/index" options={{ title: 'Goals' }} />
           <Stack.Screen name="connect/index" options={{ title: 'Connect AI' }} />
-          <Stack.Screen name="ask/index" options={{ title: 'Ask MoFin' }} />
+          <Stack.Screen name="ask/index" options={{ title: 'Ask BudgetPerso' }} />
           {/* The chat sets its own title (its name, or "New chat"). */}
           <Stack.Screen name="ask/[id]" options={{ title: 'Chat' }} />
           <Stack.Screen name="settings/index" options={{ title: 'Settings' }} />
           {/* A widget's ↻ passes through here on its way to the widget's screen. */}
           <Stack.Screen name="widget-refresh" options={{ headerShown: false, animation: 'none' }} />
-          {/* Opened by the launcher when a MoFin widget is added: what it shows. */}
+          {/* Opened by the launcher when a BudgetPerso widget is added: what it shows. */}
           <Stack.Screen name="widget-setup" options={{ title: 'Widget' }} />
           {/* Development only: the guard keeps the route out of release builds. */}
           <Stack.Protected guard={__DEV__}>

@@ -99,7 +99,7 @@ export function InvitationScreen() {
         {heading('Invitation unavailable')}
         <Text className="-mt-3 pb-5 text-center text-sm text-muted-foreground">Ask for a new one.</Text>
         <Button variant="outline" className="min-h-12 rounded-xl" onPress={done}>
-          <Text>Go to MoFin</Text>
+          <Text>Go to BudgetPerso</Text>
         </Button>
       </>,
     );

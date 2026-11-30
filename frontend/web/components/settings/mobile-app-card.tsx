@@ -18,7 +18,7 @@ export function MobileAppCard() {
       id="mobile-app"
       icon={Smartphone}
       title="Mobile app"
-      description="Install MoFin on your phone. Download again here whenever there's a new version."
+      description="Install BudgetPerso on your phone. Download again here whenever there's a new version."
       action={android ? <HelpHint label="How to install">{APK_INSTALL_HINT}</HelpHint> : undefined}
     >
       {isLoading ? (

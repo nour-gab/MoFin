@@ -116,7 +116,7 @@ export const GoalsHomeWidget = createWidget<GoalsWidgetProps>('Goals', GoalsWidg
   others: [],
   updated: '',
   note: '',
-  message: 'Open MoFin to load your goals.',
-  openUrl: 'mofin://goals',
-  refreshUrl: 'mofin://refresh?to=goals',
+  message: 'Open BudgetPerso to load your goals.',
+  openUrl: 'BudgetPerso://goals',
+  refreshUrl: 'BudgetPerso://refresh?to=goals',
 });

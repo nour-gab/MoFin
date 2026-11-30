@@ -5,7 +5,7 @@ import { WIDGET_SCREENS, widgetScreen } from '@/lib/deep-links';
 import { requestWidgetSync } from '@/widgets/widget-sync';
 
 /**
- * A widget's ↻ lands here (mofin://refresh?to=…): refetch the widget data, then go to its screen.
+ * A widget's ↻ lands here (BudgetPerso://refresh?to=…): refetch the widget data, then go to its screen.
  * Inside the signed-in group, so an expired session signs in first.
  */
 export default function WidgetRefreshScreen() {

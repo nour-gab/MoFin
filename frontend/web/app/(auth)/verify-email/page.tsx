@@ -97,7 +97,7 @@ export default function VerifyEmailPage() {
     outcome.kind === "signedIn"
       ? "You're signed in and your account is ready."
       : outcome.fromApp
-        ? "Go back to the MoFin app to carry on where you left off."
+        ? "Go back to the BudgetPerso app to carry on where you left off."
         : "Your account is ready. Sign in once to open your dashboard.";
 
   return (
@@ -112,9 +112,9 @@ export default function VerifyEmailPage() {
       <div className="flex flex-col gap-3.5">
         {outcome.kind === "verified" && outcome.fromApp && (
           <Button asChild className={AUTH_BUTTON}>
-            <a href={`mofin://verified?email=${encodeURIComponent(outcome.email)}`}>
+            <a href={`BudgetPerso://verified?email=${encodeURIComponent(outcome.email)}`}>
               <Smartphone className="size-[18px]" aria-hidden />
-              Open the MoFin app
+              Open the BudgetPerso app
             </a>
           </Button>
         )}

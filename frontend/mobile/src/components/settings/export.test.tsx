@@ -41,16 +41,16 @@ afterAll(() => getQueryClient().clear());
 describe('exportData', () => {
   it('asks for CSV, writes the exact body under the name the backend gave, and shares it as CSV', async () => {
     const csv = 'date,account,amount\n2026-11-01,Bank,-12.50\n';
-    const calls = mockFetch(() => file(csv, 'text/csv; charset=utf-8', 'attachment; filename="mofin-export-2026-11-03.csv"'));
+    const calls = mockFetch(() => file(csv, 'text/csv; charset=utf-8', 'attachment; filename="BudgetPerso-export-2026-11-03.csv"'));
     await expect(exportData('csv')).resolves.toBe('shared');
 
     expect(calls).toEqual([{ path: '/export?format=csv', method: 'GET', auth: 'Bearer access-1', body: undefined }]);
     expect(mockFile.create).toHaveBeenCalledWith({ overwrite: true });
     expect(mockFile.write).toHaveBeenCalledWith(csv);
-    expect(mockSharing.shareAsync).toHaveBeenCalledWith('file:///cache/exports/mofin-export-2026-11-03.csv', {
+    expect(mockSharing.shareAsync).toHaveBeenCalledWith('file:///cache/exports/BudgetPerso-export-2026-11-03.csv', {
       mimeType: 'text/csv',
       UTI: 'public.comma-separated-values-text',
-      dialogTitle: 'mofin-export-2026-11-03.csv',
+      dialogTitle: 'BudgetPerso-export-2026-11-03.csv',
     });
   });
 
@@ -60,7 +60,7 @@ describe('exportData', () => {
     await exportData('json');
     expect(calls[0].path).toBe('/export?format=json');
     expect(mockFile.write).toHaveBeenCalledWith(body);
-    expect(mockSharing.shareAsync).toHaveBeenCalledWith('file:///cache/exports/mofin-export.json', expect.objectContaining({ mimeType: 'application/json', UTI: 'public.json' }));
+    expect(mockSharing.shareAsync).toHaveBeenCalledWith('file:///cache/exports/BudgetPerso-export.json', expect.objectContaining({ mimeType: 'application/json', UTI: 'public.json' }));
   });
 
   it('keeps exports in their own folder, emptied before each export and cleared on sign-out', async () => {

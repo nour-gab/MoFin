@@ -102,7 +102,7 @@ test.describe("archiving categories", () => {
       const kept = await page.request.get(`/api/backend/transactions/${transactionId}`);
       expect(((await kept.json()) as Json).categoryId).toBe(categoryId);
 
-      await page.addInitScript((id) => localStorage.setItem("mofin-active-account", id), accountId);
+      await page.addInitScript((id) => localStorage.setItem("BudgetPerso-active-account", id), accountId);
       await page.goto("/transactions/new");
       const chips = page.getByRole("radiogroup", { name: "Category" });
       await expect(chips.getByRole("radio").first()).toBeVisible();

@@ -62,7 +62,7 @@ const DESCRIPTION_PLACEHOLDER: Record<string, string> = {
   TRANSFER: "Description, e.g. Move to savings",
 };
 
-const UNSAVED_STASH_KEY = "mofin-unsaved-transaction";
+const UNSAVED_STASH_KEY = "BudgetPerso-unsaved-transaction";
 
 const BLANK: TransactionFormValues = {
   type: "EXPENSE",

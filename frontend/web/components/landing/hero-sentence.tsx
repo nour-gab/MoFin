@@ -9,21 +9,21 @@ import { AnthropicLogo, OpenAILogo } from "@/components/common/ai-logos";
 
 // Each prompt sits on its app's own tile, so the switch between them reads at a glance.
 const SOURCE_STYLE: Record<HeroExample["source"], string> = {
-  MoFin: "bg-primary/15",
+  BudgetPerso: "bg-primary/15",
   Claude: "bg-[#D97757]/15 text-[#C2603F]",
   ChatGPT: "bg-foreground/[0.07] text-foreground",
 };
 
 function SourceLogo({ source }: { source: HeroExample["source"] }) {
-  if (source === "MoFin") return <LogoMark className="size-5" />;
+  if (source === "BudgetPerso") return <LogoMark className="size-5" />;
   const Logo = source === "Claude" ? AnthropicLogo : OpenAILogo;
   return <Logo className="size-[18px]" />;
 }
 
-/** One loop of the hero demo: where it was typed, what was said, and the draft MoFin made from it. */
+/** One loop of the hero demo: where it was typed, what was said, and the draft BudgetPerso made from it. */
 export interface HeroExample {
-  /** Where it was said: MoFin's own box, or an assistant MoFin is connected to. */
-  source: "MoFin" | "Claude" | "ChatGPT";
+  /** Where it was said: BudgetPerso's own box, or an assistant BudgetPerso is connected to. */
+  source: "BudgetPerso" | "Claude" | "ChatGPT";
   said: string;
   category: string;
   amount: string;
@@ -31,7 +31,7 @@ export interface HeroExample {
 
 export const HERO_EXAMPLES: readonly HeroExample[] = [
   {
-    source: "MoFin",
+    source: "BudgetPerso",
     said: "coffee with Sam, 4.50",
     category: "Dining out",
     amount: "−$4.50",
@@ -84,7 +84,7 @@ export function useHeroLoop() {
   return { example, typed, done, reduce: !!reduce };
 }
 
-/** The sentence typing itself, then the category and amount MoFin read from it. */
+/** The sentence typing itself, then the category and amount BudgetPerso read from it. */
 export function HeroSentence({ example, typed, done, reduce }: ReturnType<typeof useHeroLoop>) {
   return (
     <div

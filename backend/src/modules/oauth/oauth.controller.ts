@@ -31,7 +31,7 @@ import { AuthenticatedUser } from '../../common/types/authenticated-user';
 import { OAuthService } from './oauth.service';
 import { parseOAuthBody } from './parse-oauth-body';
 
-const SESSION_COOKIE = 'mofin_as_session';
+const SESSION_COOKIE = 'BudgetPerso_as_session';
 const SESSION_COOKIE_PATH = '/api/v1/oauth';
 
 @ApiExcludeController()
@@ -343,7 +343,7 @@ export class OAuthController {
       <h1>Authorize <span class="accent">${escapeHtml(clientName)}</span></h1>
       <p class="muted">Signed in as <strong>${escapeHtml(email)}</strong></p>
       <p class="muted">This connector is requesting access to:</p>
-      <ul><li><code>${escapeHtml(q.scope ?? 'mcp')}</code> — read and act on your MoFin data via MCP tools</li></ul>
+      <ul><li><code>${escapeHtml(q.scope ?? 'mcp')}</code> — read and act on your BudgetPerso data via MCP tools</li></ul>
       <form method="post" action="/api/v1/oauth/consent">
         ${hidden('response_type', q.response_type)}
         ${hidden('client_id', q.client_id)}
@@ -392,7 +392,7 @@ function escapeHtml(value: string): string {
 function page(body: string): string {
   return `<!doctype html><html><head><meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>MoFin — Authorize</title>
+  <title>BudgetPerso — Authorize</title>
   <style>
     :root { color-scheme: dark; }
     body { background:#050505; color:#e5e2e1; font-family: ui-sans-serif, system-ui, sans-serif;

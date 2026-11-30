@@ -58,7 +58,7 @@ export class ExportService {
     now = new Date(),
   ): Promise<ExportFile> {
     const rows = await this.load(userId);
-    const filename = `mofin-export-${now.toISOString().slice(0, 10)}.${format}`;
+    const filename = `BudgetPerso-export-${now.toISOString().slice(0, 10)}.${format}`;
     if (format === 'csv') {
       return {
         filename,

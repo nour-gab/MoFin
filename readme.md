@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/readme/banner.svg" alt="MoFin: Know where your money goes. A personal finance app where you log spending yourself or let Claude or ChatGPT draft it, and nothing counts until you approve it." width="100%">
+  <img src="docs/readme/banner.svg" alt="BudgetPerso: Know where your money goes. A personal finance app where you log spending yourself or let Claude or ChatGPT draft it, and nothing counts until you approve it." width="100%">
 </p>
 
 <p align="center">
@@ -11,28 +11,14 @@
   <a href="#development"><b>Development</b></a>
 </p>
 
-<p align="center">
-  <img alt="NestJS 10" src="https://img.shields.io/badge/NestJS-10-11120D?style=for-the-badge&logo=nestjs&logoColor=D7F205&labelColor=11120D&color=1A1A17">
-  <img alt="Next.js 16" src="https://img.shields.io/badge/Next.js-16-11120D?style=for-the-badge&logo=nextdotjs&logoColor=D7F205&labelColor=11120D&color=1A1A17">
-  <img alt="Expo 58" src="https://img.shields.io/badge/Expo-58-11120D?style=for-the-badge&logo=expo&logoColor=D7F205&labelColor=11120D&color=1A1A17">
-  <img alt="Prisma 7" src="https://img.shields.io/badge/Prisma-7-11120D?style=for-the-badge&logo=prisma&logoColor=D7F205&labelColor=11120D&color=1A1A17">
-  <img alt="PostgreSQL 16" src="https://img.shields.io/badge/PostgreSQL-16-11120D?style=for-the-badge&logo=postgresql&logoColor=D7F205&labelColor=11120D&color=1A1A17">
-  <img alt="MCP with OAuth 2.1" src="https://img.shields.io/badge/MCP-OAuth_2.1-11120D?style=for-the-badge&logo=anthropic&logoColor=D7F205&labelColor=11120D&color=1A1A17">
-</p>
 
-<p align="center">
-  <img src="docs/readme/motion.gif" alt="Typing 'coffee with Sam, 4.50' turns into a draft with the amount, category and account filled in. Approving it updates the balance, the weekly chart and the goals. Then a quick look at goals, search, Ask MoFin, the Claude connector and the phone layout." width="100%">
-  <br>
-  <sub>Want to see the real app? Here's a <a href="docs/readme/walkthrough.mp4">20-second screen recording</a>.</sub>
-</p>
+## What is BudgetPerso?
 
-## What is MoFin?
-
-MoFin (**Mo**nitor your **Fin**ances) is a personal finance app for people who want their numbers to be right.
+BudgetPeso is a personal finance app for people who want their numbers to be right.
 
 Write a purchase the way you'd say it ("coffee with Sam, 4.50"), fill in a form, or ask Claude or ChatGPT to log it for you. Anything an assistant adds shows up as a **draft**, and your balances don't change until you approve it.
 
-MoFin never saves a balance. It adds each one up from your transactions when you look, so the number always matches what you actually logged.
+BudgetPerso never saves a balance. It adds each one up from your transactions when you look, so the number always matches what you actually logged.
 
 There's a NestJS API, a Next.js web app and an Expo app for Android.
 
@@ -40,53 +26,6 @@ There's a NestJS API, a Next.js web app and an Expo app for Android.
   <img src="docs/readme/flow.svg" alt="How an AI entry reaches your balance: AI assistant, then draft, then you approve, then transaction, then balances. The assistant can never save a transaction on its own." width="100%">
 </p>
 
-## Features
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>Talk to it, then approve</h3>
-      <p>Describe a purchase in a sentence. MoFin parses it into a draft with an amount, account, category and a confidence score. Approve it as is, or open <b>Review &amp; edit</b> first. Drafts from Claude or ChatGPT show up in the same queue.</p>
-    </td>
-    <td width="50%"><img src="docs/readme/drafts.gif" alt="Typing 'Coffee with Sam, 4.50', drafting it, and approving it."></td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <picture>
-        <source media="(prefers-color-scheme: light)" srcset="docs/readme/screens/dashboard-desktop-light.png">
-        <img src="docs/readme/screens/dashboard-desktop-dark.png" alt="Dashboard with the total balance, a weekly chart and goals.">
-      </picture>
-    </td>
-    <td width="50%" valign="top">
-      <h3>A dashboard that answers "how am I doing?"</h3>
-      <p>Total balance per currency, a week-by-week chart you can flip between expenses, income and balance, a monthly summary with a category donut, and your goals at a glance. Use the account switcher to focus on one account or see them all.</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>Goals that track themselves</h3>
-      <p>Savings targets, income goals and spending caps per category. Progress comes straight from your transactions. Each goal resets when its period ends and keeps a history of past periods. A goal that falls behind moves to <b>Needs attention</b>.</p>
-    </td>
-    <td width="50%">
-      <picture>
-        <source media="(prefers-color-scheme: light)" srcset="docs/readme/screens/goals-desktop-light.png">
-        <img src="docs/readme/screens/goals-desktop-dark.png" alt="Goals page with a side-income goal, a groceries budget and an emergency fund.">
-      </picture>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <picture>
-        <source media="(prefers-color-scheme: light)" srcset="docs/readme/screens/ask-desktop-light.png">
-        <img src="docs/readme/screens/ask-desktop-dark.png" alt="Ask MoFin chat with suggested questions.">
-      </picture>
-    </td>
-    <td width="50%" valign="top">
-      <h3>Ask about your money</h3>
-      <p><b>Ask MoFin</b> answers questions from your own data, with charts: "Where did my money go this month?", "Am I on track with my goals?". Bring your own AI provider key in Settings (it's encrypted with AES-256-GCM), or use the shared one.</p>
-    </td>
-  </tr>
-</table>
 
 ### Everything else
 
@@ -107,25 +46,14 @@ There's a NestJS API, a Next.js web app and an Expo app for Android.
 ## Screenshots
 
 <p align="center">
-  <img src="docs/readme/screens/home-desktop-light.png" alt="MoFin landing page: Know where your money goes." width="100%">
+  <img src="docs/readme/screens/BudgetPerso Finance App UI Collage.png" alt="BudgetPerso landing page: Know where your money goes." width="100%">
+</p>
+<p align="center">
+  <img src="docs/readme/screens/BudgetPerso Finance App UI Collage(1).png" alt="BudgetPerso landing page: Know where your money goes." width="100%">
 </p>
 
-<table>
-  <tr>
-    <td width="50%"><img src="docs/readme/screens/transactions-desktop-dark.png" alt="Transactions grouped by day, with search and filters."><p align="center"><sub><b>Transactions</b>: grouped by day, searchable</sub></p></td>
-    <td width="50%"><img src="docs/readme/screens/accounts-desktop-dark.png" alt="Accounts grouped by type, each with its computed balance."><p align="center"><sub><b>Accounts</b>: each balance is added up from its transactions</sub></p></td>
-  </tr>
-  <tr>
-    <td width="50%"><img src="docs/readme/screens/connect-desktop-dark.png" alt="Connect an AI assistant: Claude, ChatGPT, Gemini or another client."><p align="center"><sub><b>AI connector</b>: Claude, ChatGPT, Gemini or any MCP client</sub></p></td>
-    <td width="50%"><img src="docs/readme/screens/drafts-desktop-light.png" alt="Drafts page in light mode with two pending drafts."><p align="center"><sub><b>Drafts</b>: light mode</sub></p></td>
-  </tr>
-</table>
-
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: light)" srcset="docs/readme/screens/mobile-light.png">
-    <img src="docs/readme/screens/mobile-dark.png" alt="The web app on a phone: dashboard, drafts and goals." width="88%">
-  </picture>
+
   <br>
   <sub>The web app on a phone, with its bottom navigation</sub>
 </p>
@@ -142,7 +70,7 @@ Then open **http://localhost:3001** and sign in with the demo account:
 
 | Email | Password |
 | --- | --- |
-| `demo@mofin.app` | `DemoPassw0rd!` |
+| `demo@BudgetPerso.app` | `DemoPassw0rd!` |
 
 The demo has four accounts in USD and EUR, about three months of transactions and three goals.
 
@@ -186,7 +114,7 @@ The seed is idempotent, and it refuses to run in production unless `ALLOW_DEMO_S
 
 ## Connect an AI assistant
 
-MoFin runs an MCP server behind its own OAuth 2.1 authorization server. Any MCP client can connect to it, and the **AI Connector** page in the app walks you through Claude, ChatGPT and Gemini step by step.
+BudgetPerso runs an MCP server behind its own OAuth 2.1 authorization server. Any MCP client can connect to it, and the **AI Connector** page in the app walks you through Claude, ChatGPT and Gemini step by step.
 
 ```text
 MCP URL   http://localhost:3000/api/v1/mcp
@@ -347,7 +275,7 @@ All rights reserved.
 
 <p align="center">
   <br>
-  <img src="frontend/web/public/MoFin-logo-concepts/assets/mofin-mark.svg" alt="" width="36">
+  <img src="frontend/web/public/BudgetPerso-logo-concepts/assets/BudgetPerso-mark.svg" alt="" width="36">
   <br>
-  <sub><b>MoFin</b> · Know where your money goes.</sub>
+  <sub><b>BudgetPerso</b> · Know where your money goes.</sub>
 </p>

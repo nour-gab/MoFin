@@ -69,7 +69,7 @@ export function speechErrorFor(code: ExpoSpeechRecognitionErrorCode, locale: str
     case 'aborted':
       return null; // We stopped it ourselves.
     case 'not-allowed':
-      return { kind: 'permission', message: 'MoFin needs microphone and speech access. Turn it on in Settings.' };
+      return { kind: 'permission', message: 'BudgetPerso needs microphone and speech access. Turn it on in Settings.' };
     case 'service-not-allowed':
     case 'language-not-supported':
       return { kind: 'unavailable', message: `Speech recognition isn't available on this device for ${locale}.` };

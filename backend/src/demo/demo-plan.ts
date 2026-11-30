@@ -14,7 +14,7 @@ import { CreateTransactionCommand } from '../modules/transactions/dto/transactio
  * yields the same data. Covers this month and the two before, never past `now`.
  */
 
-export const DEMO_EMAIL = 'demo@mofin.app';
+export const DEMO_EMAIL = 'demo@BudgetPerso.app';
 export const DEMO_DISPLAY_NAME = 'Alex Demo';
 export const DEMO_DEFAULT_PASSWORD = 'DemoPassw0rd!';
 export const DEMO_SEED = 20261025;

@@ -5,7 +5,7 @@ import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const API = process.env.BACKEND_URL ?? "http://localhost:3000/api/v1";
-const EMAIL = process.env.UX_FIXTURE_EMAIL ?? "ux-fixture@mofin.test";
+const EMAIL = process.env.UX_FIXTURE_EMAIL ?? "ux-fixture@BudgetPerso.test";
 const PASSWORD = process.env.UX_FIXTURE_PASSWORD ?? "UxFixture#2026";
 const DISPLAY_NAME = "UX Fixture";
 // Africa/Tunis is UTC+1 all year; the backend has no timezone field, so it lives in profile settings.

@@ -1,6 +1,6 @@
 /**
  * Rate limits keyed on the BFF-vouched client IP: one fixed X-Forwarded-For (the BFF's egress),
- * varying only `x-mofin-client-ip`; middleware wired as in main.ts.
+ * varying only `x-BudgetPerso-client-ip`; middleware wired as in main.ts.
  */
 import { INestApplication } from '@nestjs/common';
 import { APP_GUARD } from '@nestjs/core';

@@ -5,7 +5,7 @@ import { expect, test, type Locator, type Page } from "@playwright/test";
 
 test.use({ locale: "en-US" });
 
-const ACTIVE_ACCOUNT_COOKIE = "mofin-active-account";
+const ACTIVE_ACCOUNT_COOKIE = "BudgetPerso-active-account";
 
 /** Amount in thousandths, so 3-decimal currencies compare exactly. */
 const toMilli = (amount: string) => Math.round(Number(amount.replace(/[^0-9.-]/g, "")) * 1000);

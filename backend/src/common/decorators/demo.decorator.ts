@@ -6,7 +6,7 @@ export const DEMO_QUOTA_KEY = 'demoQuota';
 export type DemoQuotaName = 'ai-drafts' | 'ai-chat';
 
 /**
- * Closes a route to demo users: anything that would lock other visitors out, reach outside MoFin,
+ * Closes a route to demo users: anything that would lock other visitors out, reach outside BudgetPerso,
  * or that a throwaway account has no use for.
  */
 export const DemoBlocked = () => SetMetadata(DEMO_BLOCKED_KEY, true);

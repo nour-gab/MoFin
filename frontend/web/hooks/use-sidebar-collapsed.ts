@@ -2,8 +2,8 @@
 
 import * as React from "react";
 
-const KEY = "mofin:sidebar-collapsed";
-const EVENT = "mofin:sidebar-collapsed-change";
+const KEY = "BudgetPerso:sidebar-collapsed";
+const EVENT = "BudgetPerso:sidebar-collapsed-change";
 
 // Kept in memory too, so the choice holds for the visit when storage is blocked.
 let memory: boolean | null = null;

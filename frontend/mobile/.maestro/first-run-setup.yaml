@@ -1,4 +1,4 @@
-appId: com.sedky02.mofin
+appId: com.sedky02.BudgetPerso
 name: First-run setup (new user)
 # Registers a throwaway user, creates the first account, records the first transaction.
 # Env: MAESTRO_NEW_PASSWORD. Leaves one throwaway user behind on the backend you point the app at.

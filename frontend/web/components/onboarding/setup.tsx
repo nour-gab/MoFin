@@ -41,7 +41,7 @@ export function Setup({ step, accounts, skip, name }: Pick<StepState, "step" | "
         </h1>
         <p className="mt-2 text-[0.9375rem] text-muted-foreground">
           {step === "account"
-            ? `Welcome to MoFin${first ? `, ${first}` : ""}. Start with the account you use most.`
+            ? `Welcome to BudgetPerso${first ? `, ${first}` : ""}. Start with the account you use most.`
             : "Log something you spent or earned, and your balance and charts start to move."}
         </p>
       </header>

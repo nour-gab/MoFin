@@ -9,8 +9,8 @@ import { DASHBOARD_RECENT_LIMIT } from "@/lib/dashboard-scope";
 import type { Account } from "@/lib/types";
 import { currentSetupStep, shouldNudgeAssistant, type SetupStep } from "@/lib/onboarding";
 
-const SKIPPED_KEY = "mofin-setup-skipped";
-const NUDGE_CLOSED_KEY = "mofin-assistant-nudge-closed";
+const SKIPPED_KEY = "BudgetPerso-setup-skipped";
+const NUDGE_CLOSED_KEY = "BudgetPerso-assistant-nudge-closed";
 
 export type SetupState =
   /** No setup to show: it is over, or what decides it is still loading (the dashboard has its own). */

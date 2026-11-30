@@ -4,21 +4,21 @@
 services:
   postgres:
     image: postgres:16-alpine
-    container_name: mofin-postgres
+    container_name: BudgetPerso-postgres
     restart: unless-stopped
     environment:
       POSTGRES_USER: postgres
       POSTGRES_PASSWORD: postgres
-      POSTGRES_DB: mofin
+      POSTGRES_DB: BudgetPerso
     ports:
       - '5432:5432'
     volumes:
-      - mofin_pgdata:/var/lib/postgresql/data
+      - BudgetPerso_pgdata:/var/lib/postgresql/data
     healthcheck:
-      test: ['CMD-SHELL', 'pg_isready -U postgres -d mofin']
+      test: ['CMD-SHELL', 'pg_isready -U postgres -d BudgetPerso']
       interval: 5s
       timeout: 5s
       retries: 5
 
 volumes:
-  mofin_pgdata:
+  BudgetPerso_pgdata:

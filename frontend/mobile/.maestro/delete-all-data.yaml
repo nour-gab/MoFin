@@ -1,4 +1,4 @@
-appId: com.sedky02.mofin
+appId: com.sedky02.BudgetPerso
 name: Delete all data (throwaway user only)
 # DESTRUCTIVE: wipes every account, transaction and goal of the signed-in user. This flow creates its
 # own throwaway user and never signs in with MAESTRO_EMAIL, so it cannot touch your real account.

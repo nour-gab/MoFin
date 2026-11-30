@@ -151,7 +151,7 @@ export function rejectionReasonOf(draft: DraftTransaction): string | null {
 export function draftSourceLabel(draft: Pick<DraftTransaction, 'source' | 'sourceClient'>): string {
   switch (draft.source) {
     case 'CHAT':
-      return 'Ask MoFin';
+      return 'Ask BudgetPerso';
     case 'VOICE':
       return 'Voice';
     case 'MCP':

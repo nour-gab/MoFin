@@ -61,4 +61,4 @@ export function authorLine(
   return parts.length ? parts.join(", ") : null;
 }
 
-export const PENDING_INVITE_KEY = "mofin-pending-invite";
+export const PENDING_INVITE_KEY = "BudgetPerso-pending-invite";

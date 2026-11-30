@@ -97,7 +97,7 @@ function isTokens(value: unknown): value is AuthTokens {
 
 function warnNotSaved() {
   // No token in the message: only that saving failed.
-  console.warn('MoFin: could not save the session to secure storage; it will last until the app closes.');
+  console.warn('BudgetPerso: could not save the session to secure storage; it will last until the app closes.');
 }
 
 function revoke(token: string): Promise<void> {

@@ -41,7 +41,7 @@ function ListeningRings({ active }: { active: boolean }) {
 }
 
 /**
- * Opened by holding Add: listens at once, shows what it hears, sends the question to Ask MoFin when
+ * Opened by holding Add: listens at once, shows what it hears, sends the question to Ask BudgetPerso when
  * you pause and shows the answer with draft cards. It's all saved in an Ask chat.
  */
 export function VoiceOverlay() {
@@ -52,7 +52,7 @@ export function VoiceOverlay() {
   return (
     <Dialog open={open} onOpenChange={(next) => !next && voiceOverlay.close()}>
       <DialogContent className="gap-0 bg-card p-0" style={{ maxHeight: Math.round(height * 0.85) }}>
-        <DialogTitle className="sr-only">Ask MoFin by voice</DialogTitle>
+        <DialogTitle className="sr-only">Ask BudgetPerso by voice</DialogTitle>
         {open ? <VoiceSheet /> : null}
       </DialogContent>
     </Dialog>
@@ -129,7 +129,7 @@ function VoiceSheet() {
     <>
           <View className="flex-row items-center justify-between pb-2 pl-5 pr-14">
             <Text role="heading" aria-level={2} className="text-base font-semibold">
-              Ask MoFin
+              Ask BudgetPerso
             </Text>
             <View className="flex-row items-center gap-1">
               {chatId ? (

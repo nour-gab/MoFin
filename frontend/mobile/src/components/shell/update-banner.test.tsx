@@ -18,7 +18,7 @@ jest.mock('@/hooks/useAppRelease', () => ({
       android: {
         version: '1.0.3',
         build: 12,
-        url: 'https://example.com/mofin.apk',
+        url: 'https://example.com/BudgetPerso.apk',
         legacyUrl: null,
         notes: [],
         publishedAt: '2026-11-09T00:00:00Z',
@@ -44,7 +44,7 @@ describe('UpdateBanner', () => {
     await render(<UpdateBanner />);
     expect(screen.getByText('Version 1.0.3 is available.')).toBeTruthy();
     fireEvent.press(screen.getByText('Update'));
-    expect(open).toHaveBeenCalledWith('https://example.com/mofin.apk');
+    expect(open).toHaveBeenCalledWith('https://example.com/BudgetPerso.apk');
   });
 
   it('hides that build when the user picks Later', async () => {

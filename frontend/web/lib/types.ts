@@ -1,4 +1,4 @@
-// Hand-written domain types mirroring the MoFin REST backend (no codegen).
+// Hand-written domain types mirroring the BudgetPerso REST backend (no codegen).
 // Money values are ALWAYS decimal strings — never numbers. See lib/decimal.ts.
 
 export type AccountType = "CASH" | "BANK" | "SAVINGS" | "CRYPTO";
@@ -134,7 +134,7 @@ export interface Transaction {
   updatedAt: string;
   /** Whether this viewer may change it. Absent right after creating one, which they may. */
   canEdit?: boolean;
-  /** Who entered it and who last changed it; null once that person has left MoFin. */
+  /** Who entered it and who last changed it; null once that person has left BudgetPerso. */
   createdBy?: { id: string; displayName?: string | null } | null;
   updatedBy?: { id: string; displayName?: string | null } | null;
 
@@ -314,7 +314,7 @@ export interface AiChatDetail extends AiChatSummary {
 
 /** What sending a question returns: the chat (new or updated) and the two saved turns. */
 export interface AiChatTurn {
-  /** Set when the person's own AI key failed and MoFin's shared assistant answered instead. */
+  /** Set when the person's own AI key failed and BudgetPerso's shared assistant answered instead. */
   notice?: string;
   chat: AiChatSummary;
   messages: [AiChatMessage, AiChatMessage];

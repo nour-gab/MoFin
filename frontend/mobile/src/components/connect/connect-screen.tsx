@@ -39,7 +39,7 @@ const TRUST: { icon: LucideIcon; title: string; body: string }[] = [
   {
     icon: EyeOff,
     title: 'No keys to paste',
-    body: 'You sign in with MoFin. The assistant never sees your password.',
+    body: 'You sign in with BudgetPerso. The assistant never sees your password.',
   },
   { icon: Undo2, title: 'Easy to undo', body: 'Disconnect any time in Settings.' },
 ];
@@ -178,7 +178,7 @@ export function ConnectScreen() {
         {active === 'claude' ? (
           <>
             <Steps>
-              <Step n={1} title="Add MoFin to Claude" action={openButton('Add to Claude', claudeDeepLink(MCP_URL))}>
+              <Step n={1} title="Add BudgetPerso to Claude" action={openButton('Add to Claude', claudeDeepLink(MCP_URL))}>
                 Opens Claude with everything filled in.
               </Step>
               <Step n={2} title="Confirm in Claude">

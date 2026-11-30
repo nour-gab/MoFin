@@ -55,7 +55,7 @@ describe("DashboardGate", () => {
     await act(async () => {
       render(<DashboardGate prefetch={<PrefetchSettled outcome="timeout" />} />);
     });
-    expect(screen.getByRole("alert").textContent).toContain("MoFin is taking too long to respond.");
+    expect(screen.getByRole("alert").textContent).toContain("BudgetPerso is taking too long to respond.");
     expect(screen.queryByText(/dashboard body/)).toBeNull();
   });
 });

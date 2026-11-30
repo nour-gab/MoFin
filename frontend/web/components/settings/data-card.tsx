@@ -34,7 +34,7 @@ export function DataCard({ user, isLoading }: { user?: User; isLoading: boolean 
   async function exportAs(format: Format) {
     setPending(format);
     try {
-      await downloadFile(`/api/backend/export?format=${format}`, `mofin-export.${format}`);
+      await downloadFile(`/api/backend/export?format=${format}`, `BudgetPerso-export.${format}`);
     } catch (err) {
       if (err instanceof ApiClientError && err.status === 429) {
         toast.error("You've exported several times this hour. Try again later.", { id: "export-429" });

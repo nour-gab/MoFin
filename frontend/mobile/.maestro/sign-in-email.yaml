@@ -1,4 +1,4 @@
-appId: com.sedky02.mofin
+appId: com.sedky02.BudgetPerso
 name: Sign in with email
 # Needs: an existing user that has finished setup (the local seed account works).
 # Env: MAESTRO_EMAIL, MAESTRO_PASSWORD

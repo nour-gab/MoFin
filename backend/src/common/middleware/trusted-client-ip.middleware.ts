@@ -3,10 +3,10 @@ import { isIP } from 'node:net';
 import type { NextFunction, Request, Response } from 'express';
 
 /** Shared secret the BFF sends to prove a request came from it. */
-export const BFF_SECRET_HEADER = 'x-mofin-bff-secret';
+export const BFF_SECRET_HEADER = 'x-BudgetPerso-bff-secret';
 
 /** The client IP as the BFF saw it; only trusted next to a valid secret. */
-export const CLIENT_IP_HEADER = 'x-mofin-client-ip';
+export const CLIENT_IP_HEADER = 'x-BudgetPerso-client-ip';
 
 const TRUSTED_HEADERS = new Set([BFF_SECRET_HEADER, CLIENT_IP_HEADER]);
 

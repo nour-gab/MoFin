@@ -4,7 +4,7 @@ import * as React from 'react';
 
 // The language speech is recognized in. Empty means the device's own language. Stored per device:
 // it is about the phone's recognizer, not the account.
-const KEY = 'mofin-voice-locale';
+const KEY = 'BudgetPerso-voice-locale';
 let value: string | null = null;
 let loaded = false;
 const listeners = new Set<() => void>();

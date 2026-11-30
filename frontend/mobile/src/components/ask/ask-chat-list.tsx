@@ -131,7 +131,7 @@ export function AskChatList() {
           <Text>New chat</Text>
         </Button>
         <Text className="px-1 text-sm text-muted-foreground">
-          Answers come from your own data, with charts when a picture says it better. MoFin only reads; it never changes anything.
+          Answers come from your own data, with charts when a picture says it better. BudgetPerso only reads; it never changes anything.
         </Text>
       </View>
 

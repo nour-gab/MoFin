@@ -82,7 +82,7 @@ describe("draft cards in an Ask answer", () => {
 describe("DraftCard source label", () => {
   it.each([
     [{ source: "COMPOSER" as const }, "From Drafts"],
-    [{ source: "CHAT" as const }, "From Ask MoFin"],
+    [{ source: "CHAT" as const }, "From Ask BudgetPerso"],
     [{ source: "VOICE" as const }, "From Voice"],
     [{ source: "MCP" as const, sourceClient: "Claude" }, "From Claude"],
     [{ source: "MCP" as const, sourceClient: null }, "From Connected app"],

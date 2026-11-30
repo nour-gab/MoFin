@@ -122,7 +122,7 @@ describe("useSetup", () => {
   });
 
   it("does not skip the first account, whatever was skipped before", () => {
-    localStorage.setItem("mofin-setup-skipped", "1");
+    localStorage.setItem("BudgetPerso-setup-skipped", "1");
     setup({ accounts: [] });
     render(<Status />);
     expect(screen.getByText("step:account")).toBeTruthy();

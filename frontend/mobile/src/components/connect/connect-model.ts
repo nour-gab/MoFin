@@ -1,7 +1,7 @@
 // The connect page's data, as on the web. The web reads the connector URL from NEXT_PUBLIC_MCP_URL;
 // the app derives it from its API base, so there is no second value to keep in step.
 
-export const CONNECTOR_NAME = 'MoFin — Monitor your Finances';
+export const CONNECTOR_NAME = 'BudgetPerso — Monitor your Finances';
 export const CHATGPT_SETTINGS_URL = 'https://chatgpt.com/#settings/Connectors';
 export const NOT_AVAILABLE = "The AI connector isn't available on this server yet.";
 export const DEMO_UNAVAILABLE =
@@ -30,7 +30,7 @@ export function claudeDeepLink(mcpUrl: string): string {
 }
 
 export function geminiCliConfig(mcpUrl: string): string {
-  return JSON.stringify({ mcpServers: { mofin: { url: mcpUrl } } }, null, 2);
+  return JSON.stringify({ mcpServers: { BudgetPerso: { url: mcpUrl } } }, null, 2);
 }
 
 /** Why the connector can't be used right now, or null when it can. */

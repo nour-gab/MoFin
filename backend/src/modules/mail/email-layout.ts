@@ -1,5 +1,5 @@
 /**
- * The two layouts MoFin emails use (see backend/CLAUDE.md, "Emails"): `minimalEmail` for account
+ * The two layouts BudgetPerso emails use (see backend/CLAUDE.md, "Emails"): `minimalEmail` for account
  * and security messages, `accountCardEmail` for an email about one shared account. Built from tables
  * and inline styles because mail clients ignore stylesheets, SVG and most CSS.
  */
@@ -50,7 +50,7 @@ function logo(
       <table role="presentation" cellpadding="0" cellspacing="0" border="0" align="center"><tr><td>${mark}</td></tr></table>
     </td>
     <td width="${large ? 10 : 8}" style="font-size:0;line-height:0;">&nbsp;</td>
-    <td valign="middle" style="font-family:${FONT};font-size:${large ? 26 : 21}px;line-height:${box}px;font-weight:600;letter-spacing:-0.04em;color:${wordmark};">MoFin</td>
+    <td valign="middle" style="font-family:${FONT};font-size:${large ? 26 : 21}px;line-height:${box}px;font-weight:600;letter-spacing:-0.04em;color:${wordmark};">BudgetPerso</td>
   </tr></table>`;
 }
 
@@ -64,7 +64,7 @@ function fallbackLink(href: string, align: 'center' | 'left'): string {
 function signOff(align: 'center' | 'left'): string {
   return `<table role="presentation" cellpadding="0" cellspacing="0" border="0" align="${align}"><tr>
     <td valign="bottom" style="padding-right:8px;">${bars(MUTED, 3, [7, 4, 10], 2)}</td>
-    <td style="font-family:${FONT};font-size:11px;line-height:14px;color:${MUTED};"><span style="font-weight:600;color:${INK};">MoFin</span> &middot; Every balance, exact.</td>
+    <td style="font-family:${FONT};font-size:11px;line-height:14px;color:${MUTED};"><span style="font-weight:600;color:${INK};">BudgetPerso</span> &middot; Every balance, exact.</td>
   </tr></table>`;
 }
 

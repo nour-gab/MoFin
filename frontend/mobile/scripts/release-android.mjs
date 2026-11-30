@@ -196,5 +196,5 @@ try {
   console.warn(`  Couldn't create the tag ${tag}; create it by hand so the next release counts from here.`);
 }
 
-console.log(`\n✔ MoFin ${main.version} (build ${main.buildNumber}) is out. The site and the app pick it up within ~5 minutes.`);
+console.log(`\n✔ BudgetPerso ${main.version} (build ${main.buildNumber}) is out. The site and the app pick it up within ~5 minutes.`);
 console.log('  Commit the version change in app.config.ts.');

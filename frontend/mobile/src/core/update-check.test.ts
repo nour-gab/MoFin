@@ -1,6 +1,6 @@
 import { installedBuildNumber, isUpdateAvailable } from '@/core/update-check';
 
-const latest = { version: '1.0.3', build: 12, url: 'https://example.com/mofin.apk' };
+const latest = { version: '1.0.3', build: 12, url: 'https://example.com/BudgetPerso.apk' };
 
 describe('installedBuildNumber', () => {
   it('reads the Android versionCode', () => {

@@ -247,7 +247,7 @@ describe('Password change and sign-out everywhere (e2e)', () => {
         {
           secret: ENV.JWT_ACCESS_SECRET,
           issuer: ENV.OAUTH_ISSUER,
-          audience: 'mofin-web',
+          audience: 'BudgetPerso-web',
         },
       );
 

@@ -55,7 +55,7 @@ function emptyGoals(message: string, openUrl: string = WIDGET_LINKS.goals): Goal
   };
 }
 
-export const signedOutGoals = () => emptyGoals('Open MoFin to sign in.');
+export const signedOutGoals = () => emptyGoals('Open BudgetPerso to sign in.');
 
 export function rowTone(goal: Goal, now: Date): GoalRowTone {
   const tone = goalTone(goal, now);
@@ -110,7 +110,7 @@ export function goalsProps(input: {
   locale?: string;
 }): GoalsWidgetProps {
   const { goals, chosenIds, at } = input;
-  if (!goals.length) return emptyGoals('Set a goal in MoFin to follow it here.');
+  if (!goals.length) return emptyGoals('Set a goal in BudgetPerso to follow it here.');
   const chosen = chosenIds
     .map((id) => goals.find((g) => g.id === id))
     .filter((g): g is Goal => !!g)

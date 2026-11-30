@@ -1,4 +1,4 @@
-appId: com.sedky02.mofin
+appId: com.sedky02.BudgetPerso
 name: Add a transaction
 # Needs: a user with at least one account. Env: MAESTRO_EMAIL, MAESTRO_PASSWORD
 ---

@@ -164,7 +164,7 @@ describe("backend proxy passthrough", () => {
       new Response(csv, {
         headers: {
           "content-type": "text/csv; charset=utf-8",
-          "content-disposition": 'attachment; filename="mofin-export-2026-10-25.csv"',
+          "content-disposition": 'attachment; filename="BudgetPerso-export-2026-10-25.csv"',
           "x-internal": "not for the browser",
         },
       }),
@@ -174,7 +174,7 @@ describe("backend proxy passthrough", () => {
 
     expect(res.status).toBe(200);
     expect(res.headers.get("content-type")).toBe("text/csv; charset=utf-8");
-    expect(res.headers.get("content-disposition")).toBe('attachment; filename="mofin-export-2026-10-25.csv"');
+    expect(res.headers.get("content-disposition")).toBe('attachment; filename="BudgetPerso-export-2026-10-25.csv"');
     expect(res.headers.get("x-internal")).toBeNull();
     expect(res.headers.get("x-request-id")).toBeTruthy();
     const bytes = new Uint8Array(await res.arrayBuffer());

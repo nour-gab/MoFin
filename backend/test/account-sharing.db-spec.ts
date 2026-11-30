@@ -218,7 +218,7 @@ describe('Account sharing (Postgres)', () => {
       expect(JSON.stringify(response)).not.toContain(mail.lastToken());
     });
 
-    it('answers the same whether or not the address has a MoFin account', async () => {
+    it('answers the same whether or not the address has a BudgetPerso account', async () => {
       const owner = await user('owner');
       const known = await user('known');
       const { id } = await account(owner.id);
@@ -870,7 +870,7 @@ describe('Account sharing (Postgres)', () => {
       await ownership.transfer(next.owner.id, next.accountId, next.guest.id);
       expect(mail.sent.at(-1)).toMatchObject({
         to: next.guest.email,
-        subject: 'You now own an account on MoFin',
+        subject: 'You now own an account on BudgetPerso',
       });
     });
   });

@@ -42,7 +42,7 @@ export function Hero() {
             className="group mb-7 inline-flex min-h-11 items-center gap-2.5 rounded-full border border-border bg-card py-1.5 pr-4 pl-1.5 text-base shadow-surface transition-colors hover:bg-muted focus-visible:outline-none focus-visible:ring-3 focus-visible:ring-ring xl:hidden"
           >
             <span className="rounded-full bg-primary px-2.5 py-1 text-sm font-semibold text-primary-foreground">New</span>
-            <span className="font-medium">Get MoFin for Android</span>
+            <span className="font-medium">Get BudgetPerso for Android</span>
             <ArrowRight className="size-4 text-muted-foreground transition-transform group-hover:translate-x-0.5" aria-hidden />
           </a>
         )}
@@ -128,7 +128,7 @@ function AndroidSticker({ version }: { version: string }) {
           </span>
           <span className="min-w-0">
             <span className="block text-xs font-medium text-[#D7F205]">New · v{version}</span>
-            <span className="mt-0.5 block text-base leading-tight font-semibold">MoFin is on Android</span>
+            <span className="mt-0.5 block text-base leading-tight font-semibold">BudgetPerso is on Android</span>
           </span>
         </span>
         <span className="mt-4 flex items-center justify-between rounded-full bg-[#D7F205] px-4 py-2 text-sm font-semibold text-[#11120D]">

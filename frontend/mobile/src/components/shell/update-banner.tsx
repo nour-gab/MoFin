@@ -18,7 +18,7 @@ export function UpdateBanner() {
   const { data } = useAppRelease(android);
   const latest = data?.android;
   const installed = installedBuildNumber(Application.nativeBuildVersion);
-  const [dismissed, dismiss] = useStoredFlag(`mofin-update-dismissed-${latest?.build ?? 0}`);
+  const [dismissed, dismiss] = useStoredFlag(`BudgetPerso-update-dismissed-${latest?.build ?? 0}`);
 
   if (!android || !latest || dismissed || !isUpdateAvailable(installed, latest)) return null;
 

@@ -135,8 +135,8 @@ describe('summaryProps', () => {
     expect(props).toMatchObject({ kind: 'data', title: 'This month', scope: 'All accounts', note: '' });
     expect(props.balance).toContain('1,120.750');
     expect(props.expenses).toContain('830.125');
-    expect(props.openUrl).toBe('mofin://dashboard');
-    expect(props.refreshUrl).toBe('mofin://refresh?to=dashboard');
+    expect(props.openUrl).toBe('BudgetPerso://dashboard');
+    expect(props.refreshUrl).toBe('BudgetPerso://refresh?to=dashboard');
   });
 
   it('names a single account and the week, and opens the dashboard', () => {

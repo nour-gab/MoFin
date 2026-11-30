@@ -12,11 +12,11 @@ import { ChatWindow, Composer, Reserve, Thinking, ToolChip, UserBubble } from ".
 import { SPRING } from "./motion";
 import { marksFromDelays, stageAtMarks, typedBetween } from "./chat-progress";
 
-const QUESTION = "I just spent 12.50 on lunch at Panera, can you add it to MoFin?";
-const REPLY = "Done. I've added it to MoFin as a draft: $12.50, Dining out, from Everyday checking. Approve it there and it's saved.";
+const QUESTION = "I just spent 12.50 on lunch at Panera, can you add it to BudgetPerso?";
+const REPLY = "Done. I've added it to BudgetPerso as a draft: $12.50, Dining out, from Everyday checking. Approve it there and it's saved.";
 const TOOL = "create_draft_transaction";
 
-// The stages, 1 typing, 2 sent, 3 thinking, 4 tool call, 5 reply, 6 draft in MoFin, 7 approved, 8 in
+// The stages, 1 typing, 2 sent, 3 thinking, 4 tool call, 5 reply, 6 draft in BudgetPerso, 7 approved, 8 in
 // the ledger. These weights set how much of the scroll each one gets, in proportion.
 const STAGES = [300, 1900, 500, 1200, 900, 2700, 1500, 800] as const;
 const MARKS = marksFromDelays(STAGES);
@@ -30,17 +30,17 @@ const APPROVED = 7;
 const SAVED = 8;
 
 const STEPS = [
-  { title: "You ask", text: "Tell Claude or ChatGPT what you spent, or type it in MoFin. There's no form to fill in." },
-  { title: "You check the draft", text: "It arrives in MoFin as a draft. Fix anything before it counts." },
+  { title: "You ask", text: "Tell Claude or ChatGPT what you spent, or type it in BudgetPerso. There's no form to fill in." },
+  { title: "You check the draft", text: "It arrives in BudgetPerso as a draft. Fix anything before it counts." },
   { title: "It's saved", text: "Approve it and it goes into your ledger, and every balance updates." },
 ];
 
 // What the animation shows, for screen readers (the animation itself is hidden from them).
 const DESCRIPTION =
-  "In this example, someone asks Claude to add $12.50 for lunch at Panera. Claude uses MoFin's create_draft_transaction tool, the entry waits in MoFin as a draft, and once it's approved it goes into the ledger and the Everyday checking balance goes from $4,230.90 to $4,218.40.";
+  "In this example, someone asks Claude to add $12.50 for lunch at Panera. Claude uses BudgetPerso's create_draft_transaction tool, the entry waits in BudgetPerso as a draft, and once it's approved it goes into the ledger and the Everyday checking balance goes from $4,230.90 to $4,218.40.";
 
 /**
- * How an entry really gets in: Claude calls create_draft_transaction and the draft waits in MoFin
+ * How an entry really gets in: Claude calls create_draft_transaction and the draft waits in BudgetPerso
  * until you approve it. On desktop the demo follows your scroll.
  */
 export function HowItWorks() {
@@ -139,7 +139,7 @@ export function HowItWorks() {
           <div className="overflow-hidden rounded-hero border border-border bg-card shadow-hero">
             <div className="flex items-center gap-2.5 border-b border-border px-5 py-3">
               <LogoMark className="size-7" />
-              <span className="text-sm font-semibold">MoFin</span>
+              <span className="text-sm font-semibold">BudgetPerso</span>
               <span className="ml-auto text-xs text-muted-foreground">Drafts</span>
             </div>
 
@@ -219,7 +219,7 @@ function Messages({
         {slot === "tool" && (
           // The tool call appearing is part of the conversation. avoid-ai-design-ignore: M1
           <motion.div initial={{ opacity: 0, y: 6 }} animate={{ opacity: 1, y: 0 }} transition={SPRING}>
-            <ToolChip verb="Used MoFin" tool={TOOL} done={toolDone} />
+            <ToolChip verb="Used BudgetPerso" tool={TOOL} done={toolDone} />
           </motion.div>
         )}
       </div>

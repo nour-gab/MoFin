@@ -13,9 +13,9 @@ import { pushStatus, type PushStatus } from '@/notifications/push-logic';
 import { enablePush, pushSupported, readPermission } from '@/notifications/push-registration';
 
 export const NOTIFICATIONS_COPY = {
-  description: 'Choose what MoFin sends to this phone.',
-  off: 'Notifications are off for MoFin on this phone.',
-  blocked: 'Notifications are blocked for MoFin. Allow them in your phone settings.',
+  description: 'Choose what BudgetPerso sends to this phone.',
+  off: 'Notifications are off for BudgetPerso on this phone.',
+  blocked: 'Notifications are blocked for BudgetPerso. Allow them in your phone settings.',
   unsupported: 'Notifications are only available in the phone app.',
   mcpDrafts: 'Drafts from connected apps',
   recurring: 'Recurring transactions posted',

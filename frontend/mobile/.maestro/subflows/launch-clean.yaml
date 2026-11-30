@@ -1,4 +1,4 @@
-appId: com.sedky02.mofin
+appId: com.sedky02.BudgetPerso
 ---
 # Fresh install state: no session, no stored flags. (clearKeychain matters on iOS only.)
 - launchApp:

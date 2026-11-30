@@ -4,8 +4,8 @@ import { downloadFile, filenameFromDisposition } from "@/lib/download";
 
 describe("filenameFromDisposition", () => {
   it("reads the quoted filename the export sends", () => {
-    expect(filenameFromDisposition('attachment; filename="mofin-export-2026-10-25.csv"', "x")).toBe(
-      "mofin-export-2026-10-25.csv",
+    expect(filenameFromDisposition('attachment; filename="BudgetPerso-export-2026-10-25.csv"', "x")).toBe(
+      "BudgetPerso-export-2026-10-25.csv",
     );
   });
 
@@ -20,9 +20,9 @@ describe("filenameFromDisposition", () => {
   });
 
   it("falls back without a header or a filename", () => {
-    expect(filenameFromDisposition(null, "mofin-export.json")).toBe("mofin-export.json");
-    expect(filenameFromDisposition("attachment", "mofin-export.json")).toBe("mofin-export.json");
-    expect(filenameFromDisposition('attachment; filename=""', "mofin-export.json")).toBe("mofin-export.json");
+    expect(filenameFromDisposition(null, "BudgetPerso-export.json")).toBe("BudgetPerso-export.json");
+    expect(filenameFromDisposition("attachment", "BudgetPerso-export.json")).toBe("BudgetPerso-export.json");
+    expect(filenameFromDisposition('attachment; filename=""', "BudgetPerso-export.json")).toBe("BudgetPerso-export.json");
   });
 
   it("strips path separators", () => {
@@ -43,7 +43,7 @@ describe("downloadFile", () => {
       ),
     );
 
-    const error = await downloadFile("/api/backend/export?format=csv", "mofin-export.csv").catch((e) => e);
+    const error = await downloadFile("/api/backend/export?format=csv", "BudgetPerso-export.csv").catch((e) => e);
 
     expect(error).toBeInstanceOf(ApiClientError);
     expect(error.status).toBe(429);
@@ -52,7 +52,7 @@ describe("downloadFile", () => {
   it("copes with an error that has no JSON body", async () => {
     vi.stubGlobal("fetch", vi.fn(async () => new Response("Bad gateway", { status: 502, statusText: "Bad Gateway" })));
 
-    const error = await downloadFile("/api/backend/export?format=json", "mofin-export.json").catch((e) => e);
+    const error = await downloadFile("/api/backend/export?format=json", "BudgetPerso-export.json").catch((e) => e);
 
     expect(error).toBeInstanceOf(ApiClientError);
     expect(error.status).toBe(502);

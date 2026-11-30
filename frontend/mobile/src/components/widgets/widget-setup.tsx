@@ -84,7 +84,7 @@ function Row({
 }
 
 /**
- * Opened by the launcher when a widget is added (mofin://widget-setup?widget=…) or reconfigured.
+ * Opened by the launcher when a widget is added (BudgetPerso://widget-setup?widget=…) or reconfigured.
  * The widget already shows defaults; Done saves the choice and goes home.
  */
 export function WidgetSetup({ widget }: { widget: WidgetName }) {
@@ -194,7 +194,7 @@ export function WidgetSetup({ widget }: { widget: WidgetName }) {
                 <Text nativeID="widget-hide-amounts" className="text-[0.9375rem]">
                   Hide amounts
                 </Text>
-                <Text className="text-xs text-muted-foreground">Show •••• instead of numbers in every MoFin widget.</Text>
+                <Text className="text-xs text-muted-foreground">Show •••• instead of numbers in every BudgetPerso widget.</Text>
               </View>
               <Switch
                 aria-labelledby="widget-hide-amounts"

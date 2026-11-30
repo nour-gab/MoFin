@@ -1,8 +1,8 @@
 # CLAUDE.md
 
-# MoFin
+# BudgetPerso
 
-MoFin (Monitor your Finances) is an AI-native personal finance platform.
+BudgetPerso (Monitor your Finances) is an AI-native personal finance platform.
 
 Its goal is to allow users to manage finances manually and through AI assistants such as ChatGPT, Gemini, and Claude using MCP tools and APIs.
 
@@ -66,7 +66,7 @@ Never implement large changes without approval.
 
 # Project Vision
 
-MoFin is not an expense tracker.
+BudgetPerso is not an expense tracker.
 
 It is a personal financial operating system.
 
@@ -222,14 +222,14 @@ Every email the backend sends uses one of the two layouts in `src/modules/mail/e
 
 ## `accountCardEmail()`, from top to bottom
 
-1. The large MoFin logo, centred.
+1. The large BudgetPerso logo, centred.
 2. A white card holding:
    * the heading ("Sam invited you") and one muted sentence on what the reader can do;
    * the dark account card: a muted label and an outlined lime tag (the role) on the top row, the account name large, a muted detail line ("Shared by Sam") and the logo's three lime bars in the bottom corner;
    * one full-width lime button.
 3. Under the card, centred: the footnote, the button's link written out, then the sign-off.
 
-Both end with the sign-off "MoFin · Every balance, exact." next to the three bars.
+Both end with the sign-off "BudgetPerso · Every balance, exact." next to the three bars.
 
 ## Design rules
 

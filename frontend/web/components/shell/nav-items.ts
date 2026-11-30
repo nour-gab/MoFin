@@ -27,7 +27,7 @@ export const NAV_ITEMS: NavItem[] = [
   { href: "/accounts", label: "Accounts", icon: Wallet },
   { href: "/goals", label: "Goals", icon: Target },
   { href: "/transactions/new", label: "New Transaction", icon: PlusCircle },
-  { href: "/ask", label: "Ask MoFin", icon: MessageCircle },
+  { href: "/ask", label: "Ask BudgetPerso", icon: MessageCircle },
   { href: "/drafts", label: "Drafts", icon: Sparkles, badge: "drafts" },
   { href: "/transactions", label: "Transactions", icon: ReceiptText },
   { href: "/categories", label: "Categories", icon: Tags },

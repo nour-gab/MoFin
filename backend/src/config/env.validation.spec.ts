@@ -1,7 +1,7 @@
 import { validateEnv } from './env.validation';
 
 const base = {
-  DATABASE_URL: 'postgresql://user:pass@localhost:5432/mofin',
+  DATABASE_URL: 'postgresql://user:pass@localhost:5432/BudgetPerso',
   JWT_ACCESS_SECRET: 'a'.repeat(40),
   JWT_MCP_SECRET: 'b'.repeat(40),
   REFRESH_TOKEN_SECRET: 'c'.repeat(40),

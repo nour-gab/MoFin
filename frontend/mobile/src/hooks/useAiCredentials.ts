@@ -21,7 +21,7 @@ export interface AiProviderStatus {
 export interface AiCredentials {
   /** False when the server has no encryption key, so keys can't be stored. */
   available: boolean;
-  /** null: the shared MoFin assistant answers. */
+  /** null: the shared BudgetPerso assistant answers. */
   activeProvider: AiProviderId | null;
   fallbackEnabled: boolean;
   providers: AiProviderStatus[];

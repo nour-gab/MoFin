@@ -18,7 +18,7 @@ export function AppVersionRow() {
   return (
     <View className="mt-6 flex-row items-center gap-3 rounded-xl border border-border bg-card px-4 py-3">
       <View className="min-w-0 flex-1">
-        <Text className="text-base font-medium">MoFin {version ?? 'dev'}</Text>
+        <Text className="text-base font-medium">BudgetPerso {version ?? 'dev'}</Text>
         <Text className="text-sm text-muted-foreground">
           {update && latest
             ? `Version ${latest.version} is available`

@@ -32,7 +32,7 @@ export function invitationEmail({
   return {
     subject: `${inviter} invited you to ${accountName}`,
     text: [
-      `${inviter} invited you to ${accountName} on MoFin, as ${roleLabel.toLowerCase()}.`,
+      `${inviter} invited you to ${accountName} on BudgetPerso, as ${roleLabel.toLowerCase()}.`,
       '',
       link,
       '',
@@ -40,7 +40,7 @@ export function invitationEmail({
     ].join('\n'),
     html: accountCardEmail({
       title: `${who} invited you to ${account}`,
-      preheader: `Join ${account} on MoFin.`,
+      preheader: `Join ${account} on BudgetPerso.`,
       heading: `${who} invited you`,
       intro: ROLE_INTRO[role],
       card: {

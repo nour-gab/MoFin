@@ -8,7 +8,7 @@ import { ALL_ACCOUNTS as ALL, resolveActiveAccount } from "@/core/dashboard-scop
 
 // A per-device convenience (like a remembered tab), not server state: it only pre-fills account
 // fields. No cookie mirror here: the web needed it so the server could prefetch.
-const STORAGE_KEY = "mofin-active-account";
+const STORAGE_KEY = "BudgetPerso-active-account";
 const listeners = new Set<() => void>();
 let stored: string | undefined;
 let loaded = false;

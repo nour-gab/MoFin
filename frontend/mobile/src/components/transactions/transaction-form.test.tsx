@@ -356,7 +356,7 @@ describe('TransactionForm: recurring', () => {
 describe('TransactionForm: default account', () => {
   it('waits for the stored active account before it shows a default', async () => {
     user = { ...user, settings: { mainAccountId: 'a1' } };
-    await AsyncStorage.setItem('mofin-active-account', 'a2');
+    await AsyncStorage.setItem('BudgetPerso-active-account', 'a2');
     let release: () => void = () => {};
     const getItem = AsyncStorage.getItem as jest.Mock;
     const realGetItem = getItem.getMockImplementation();

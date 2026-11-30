@@ -78,7 +78,7 @@ describe('goalsProps', () => {
       { name: 'Goal a', percent: '50%' },
       { name: 'Goal d', percent: '0%' },
     ]);
-    expect(props.openUrl).toBe('mofin://goals');
+    expect(props.openUrl).toBe('BudgetPerso://goals');
   });
 
   it('works with one goal, no pills', () => {
@@ -96,7 +96,7 @@ describe('goalsProps', () => {
 
   it('asks to choose when none are picked yet, and links to the setup', () => {
     const props = goalsProps({ goals, chosenIds: [], at: NOW });
-    expect(props).toMatchObject({ kind: 'message', openUrl: 'mofin://widget-setup?widget=Goals' });
+    expect(props).toMatchObject({ kind: 'message', openUrl: 'BudgetPerso://widget-setup?widget=Goals' });
     expect(props.message).toMatch(/choose/);
   });
 

@@ -69,7 +69,7 @@ export function DataSection() {
 }
 
 /**
- * Deletes everything recorded in MoFin and keeps the account, its sign-ins and its connected AI
+ * Deletes everything recorded in BudgetPerso and keeps the account, its sign-ins and its connected AI
  * apps; the user stays signed in. Behind the typed word DELETE, with the web's wording.
  */
 export function DeleteDataRow({ user, isLoading }: { user?: User; isLoading: boolean }) {

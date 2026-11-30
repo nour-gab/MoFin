@@ -1,4 +1,4 @@
-# MoFin web
+# BudgetPerso web
 
 Next.js app: the UI plus a BFF proxy to the API. Setup, architecture and environment variables are in the [root README](../../readme.md). Read `AGENTS.md` before changing code, since this Next.js version has breaking changes.
 

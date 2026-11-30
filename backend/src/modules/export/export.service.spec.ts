@@ -228,7 +228,7 @@ describe('ExportService', () => {
     it('names the file after the export day', async () => {
       const { service } = makeService();
       const file = await service.export('user-1', 'json', NOW);
-      expect(file.filename).toBe('mofin-export-2026-10-25.json');
+      expect(file.filename).toBe('BudgetPerso-export-2026-10-25.json');
       expect(file.contentType).toMatch(/^application\/json/);
     });
   });
@@ -265,7 +265,7 @@ describe('ExportService', () => {
       });
       const file = await service.export('user-1', 'csv', NOW);
 
-      expect(file.filename).toBe('mofin-export-2026-10-25.csv');
+      expect(file.filename).toBe('BudgetPerso-export-2026-10-25.csv');
       expect(file.contentType).toBe('text/csv; charset=utf-8');
       expect(file.body.startsWith(UTF8_BOM)).toBe(true);
       const lines = file.body.slice(1).trimEnd().split('\r\n');

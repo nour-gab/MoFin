@@ -36,7 +36,7 @@ async function openNewTransaction(page: Page) {
   const accounts = await firstPage(page.request, "/accounts");
   const main = accounts.find((a) => a.name === "Main checking");
   expect(main, "fixture account \"Main checking\" not found: run `npm run e2e:seed`").toBeTruthy();
-  await page.addInitScript((id) => localStorage.setItem("mofin-active-account", id), String(main!.id));
+  await page.addInitScript((id) => localStorage.setItem("BudgetPerso-active-account", id), String(main!.id));
 
   await page.goto("/transactions/new");
   await expect(page.getByRole("heading", { level: 1, name: "New transaction" })).toBeVisible();

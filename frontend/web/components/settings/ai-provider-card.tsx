@@ -26,7 +26,7 @@ export const AI_PROVIDER_COPY = {
   keyHelp:
     "Your key is encrypted on our server and used only to send your own requests to the provider you chose. It is never shown again, only its last four characters. Remove it here at any time.",
   fallbackHelp:
-    "If your provider refuses your key or is down, MoFin can answer that one request with its own shared assistant (hosted on Groq). Your question and the figures it needs then go to that service instead of the provider you chose. Turn this off to see an error instead.",
+    "If your provider refuses your key or is down, BudgetPerso can answer that one request with its own shared assistant (hosted on Groq). Your question and the figures it needs then go to that service instead of the provider you chose. Turn this off to see an error instead.",
   demo: "Not available in the demo. Create your own account to use your own AI key.",
   unavailable: "Storing your own key isn't set up on this server.",
 } as const;
@@ -132,7 +132,7 @@ export function AiProviderCard({ user, isLoading }: { user?: User; isLoading: bo
           <ul className="divide-y divide-border overflow-hidden rounded-xl border border-border" aria-label="AI providers">
             <li className="flex items-center gap-3 p-3">
               <div className="min-w-0 flex-1">
-                <p className="truncate text-sm font-medium">MoFin assistant</p>
+                <p className="truncate text-sm font-medium">BudgetPerso assistant</p>
                 <p className="text-xs text-muted-foreground">Shared, no key needed</p>
               </div>
               {sharedActive ? (
@@ -211,7 +211,7 @@ export function AiProviderCard({ user, isLoading }: { user?: User; isLoading: bo
             <div className="flex items-center justify-between gap-3">
               <div className="flex min-w-0 items-center gap-1">
                 <label htmlFor="ai-fallback" className="text-sm font-medium">
-                  If my key fails, use MoFin&apos;s shared assistant
+                  If my key fails, use BudgetPerso&apos;s shared assistant
                 </label>
                 <HelpHint label="What the fallback sends">{AI_PROVIDER_COPY.fallbackHelp}</HelpHint>
               </div>
@@ -232,7 +232,7 @@ export function AiProviderCard({ user, isLoading }: { user?: User; isLoading: bo
         title={`Remove your ${toRemove?.label ?? ""} key?`}
         description={
           toRemove && data?.activeProvider === toRemove.provider
-            ? "Questions will go back to MoFin's shared assistant. You can add a key again later."
+            ? "Questions will go back to BudgetPerso's shared assistant. You can add a key again later."
             : "You can add a key again later."
         }
         confirmLabel="Remove"

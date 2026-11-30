@@ -5,7 +5,7 @@ import { expect, test, type Locator, type Page } from "@playwright/test";
 
 test.use({ locale: "en-US" });
 
-const ACTIVE_ACCOUNT_COOKIE = "mofin-active-account";
+const ACTIVE_ACCOUNT_COOKIE = "BudgetPerso-active-account";
 const FIXTURE_SPLIT = "Supermarket and pharmacy receipt";
 
 type Category = { id: string; name: string; type: string };
@@ -135,7 +135,7 @@ test.describe("split categories (UX fixture)", () => {
 test.describe("split categories (split after picking a category)", () => {
   test.use({ storageState: { cookies: [], origins: [] } });
 
-  const EMAIL = "b05-split-category@mofin.test";
+  const EMAIL = "b05-split-category@BudgetPerso.test";
   const PASSWORD = "SplitCategory#2026";
   const ACCOUNT = "B05 Checking";
   const CATEGORY = "B05 Groceries";

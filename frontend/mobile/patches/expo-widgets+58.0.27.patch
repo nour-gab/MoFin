@@ -78,7 +78,7 @@ index 0fcc4a9..3bc53e4 100644
 -const createWidgetInfoXml = (widget)=>{
 +const createWidgetInfoXml = (widget, androidPackage)=>{
      const android = getAndroidWidgetConfig(widget);
-+    // MoFin patch: `android.configureActivity` names an activity (in the app's package) that the
++    // BudgetPerso patch: `android.configureActivity` names an activity (in the app's package) that the
 +    // launcher opens when the widget is added, and again from "reconfigure" on Android 12+.
 +    const configureActivity = widget.android?.configureActivity;
 +    const configure = typeof configureActivity === 'string' && /^[A-Za-z_][A-Za-z0-9_]*$/.test(configureActivity) ? `

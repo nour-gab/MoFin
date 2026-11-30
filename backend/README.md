@@ -1,4 +1,4 @@
-# MoFin backend
+# BudgetPerso backend
 
 NestJS modular monolith with Prisma and PostgreSQL. Setup, architecture and environment variables are in the [root README](../readme.md). This file covers backend specifics.
 
